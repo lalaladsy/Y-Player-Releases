@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.53",
-    "versionCode": 625,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.53/Y-PLAYER-1.0.53.apk",
-    "sha256": "da32183c1bdc5cc4ae1bcfcf89e8b8ec056e27c210008491acc2b32547404e84",
-    "notes": "保号账本重构：三段时间显示、增量结算、周期内不清零、完成判定看周期、开始下一个/冷却/新周期提示等一批修复。"
+    "version": "1.0.56",
+    "versionCode": 628,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.56/Y-PLAYER-1.0.56.apk",
+    "sha256": "ff65f58305ff49d1b7e828dcc14a854d9b12aa376afadfdedd88c6d91b2222c1",
+    "notes": "完成的服务器回到等待到期；网络限制改为设置页全局开关。"
   },
   "beta": {
-    "version": "1.0.53-beta",
-    "versionCode": 625,
+    "version": "1.0.56-beta",
+    "versionCode": 628,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
