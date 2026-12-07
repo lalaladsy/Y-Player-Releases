@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.20",
-    "versionCode": 592,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.20/Y-PLAYER-1.0.20.apk",
-    "sha256": "4e05c21412e759a8765f60886e75e6d7b6cec9e0e26d721e17d5ca10ee570401",
-    "notes": "新增本周期统计层：已完成标记在周期内一直保留并继续增长，只在下个周期清零。"
+    "version": "1.0.23",
+    "versionCode": 595,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.23/Y-PLAYER-1.0.23.apk",
+    "sha256": "5c203b56941acdcdc1d9665effe997615db57846eff557be735b6c74c37bf73a",
+    "notes": "4K 后台优先服务器转码、无片源不冷却、暂停卡片可回等待区；含本周期统计层。"
   },
   "beta": {
-    "version": "1.0.20-beta",
-    "versionCode": 592,
+    "version": "1.0.23-beta",
+    "versionCode": 595,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
