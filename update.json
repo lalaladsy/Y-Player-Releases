@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.57",
-    "versionCode": 629,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.57/Y-PLAYER-1.0.57.apk",
-    "sha256": "7b41cbd791b8c17725948e4e0afbd9cf2b7e8ce1c7429ffa67f1f442c2c9f35a",
-    "notes": "设置页网络项文案修正：开启后仅 Wi-Fi 可观看和后台保号，关闭后 Wi-Fi 与移动数据都可以。"
+    "version": "1.0.61",
+    "versionCode": 633,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.61/Y-PLAYER-1.0.61.apk",
+    "sha256": "c3fd908442b9fa9fa8273f1f75a892b1a09392652c6862ec0835b1ab3392bbd5",
+    "notes": "修复后台保号无法启动：系统停 Job 不再取消播放。"
   },
   "beta": {
-    "version": "1.0.57-beta",
-    "versionCode": 629,
+    "version": "1.0.61-beta",
+    "versionCode": 633,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
