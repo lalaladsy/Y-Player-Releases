@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.75",
-    "versionCode": 647,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.75/Y-PLAYER-1.0.75.apk",
-    "sha256": "3b05c79b8ff68b31a4bc9b295acbcdd75960656e1a5e10365cca9f24687e58b8",
-    "notes": "- 服务器编辑新增「强制直连（绕过 VPN / 代理）」开关（按服务器保存）\n- 开启后本应用绑定物理网卡（Wi‑Fi 优先，其次移动数据），播放、元数据与后台保号都走直连\n- 播放结束/保号结束自动恢复系统默认网络；没有物理网络或 VPN 锁定模式时自动回退，不阻断播放\n- 日志 `EP_NET force direct bind=...` 可确认是否生效"
+    "version": "1.0.76",
+    "versionCode": 648,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.76/Y-PLAYER-1.0.76.apk",
+    "sha256": "6a5fc4f727551f5d4104b08b25105154f609ec6755ef1159cd2d8d4279cb1d0b",
+    "notes": "- 客户端身份预设「Hills 1.12」UA 更新为 `Hills/android 1.12.0-beta.2`（Hills vc 4142），Client/Version 同步"
   },
   "beta": {
-    "version": "1.0.75-beta",
-    "versionCode": 647,
+    "version": "1.0.76-beta",
+    "versionCode": 648,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
