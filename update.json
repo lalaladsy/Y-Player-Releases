@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.9",
-    "versionCode": 581,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.9/Y-PLAYER-1.0.9.apk",
-    "sha256": "05f500c7daef9211d0034584953532094dc198dd0820d47fe9f4c60f3960c25f",
-    "notes": "备份链路修好：0KB 修复、加密可选、入口合并、WebDAV 按类型列文件并手动选择。"
+    "version": "1.0.12",
+    "versionCode": 584,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.12/Y-PLAYER-1.0.12.apk",
+    "sha256": "fa623e5ae5549ffb0951946b41963f02449d3bcafea1f522f3e281dd8b2d4c44",
+    "notes": "保号总开关真正生效；开始到期任务带确认；Exo 心跳补回；自动暂停清零；MPV 回退 seek 修复；构建与更新器加固。"
   },
   "beta": {
-    "version": "1.0.9-beta",
-    "versionCode": 581,
+    "version": "1.0.12-beta",
+    "versionCode": 584,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
