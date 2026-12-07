@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.14",
-    "versionCode": 586,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.14/Y-PLAYER-1.0.14.apk",
-    "sha256": "9a5d6a7c2d3c93b8ad05beb259018b5b77be12101683d0a1b354cb2990314b46",
-    "notes": "保号需要时长不再被单集截断；无下一集自动换剧继续累计；连续模式只选够长的片源。"
+    "version": "1.0.15",
+    "versionCode": 587,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.15/Y-PLAYER-1.0.15.apk",
+    "sha256": "d18c38bcb3f7071ba733e553afbdae7a87145ac059777bc7e3e5c29a1edd68f1",
+    "notes": "播放时长上限放宽到 1440 分钟（24 小时），应对一次看满几百分钟的服务器。"
   },
   "beta": {
-    "version": "1.0.14-beta",
-    "versionCode": 586,
+    "version": "1.0.15-beta",
+    "versionCode": 587,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
