@@ -1,16 +1,16 @@
 {
   "stable": {
-    "version": "1.0.78",
-    "versionCode": 650,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.78/Y-PLAYER-1.0.78.apk",
-    "sha256": "8b4d69742b995a780fa365cae02b208e56190d0847e54113b61b7d529e864925",
-    "notes": "- 修复保号页面闪退：播放器已释放（结束/换片）后，tick 回调仍访问 `player.getPlaybackState()`"
+    "version": "1.0.79",
+    "versionCode": 651,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.79/Y-PLAYER-1.0.79.apk",
+    "sha256": "18c6fd369051769e5537767f0fcad5fdc60698a36794afaaf6219ac6bd028bc3",
+    "notes": "- 累计口径的「还差」改按本周期剩余计算（原按本轮，出现 600 分需观看却显示还差 597 分）\n- 连续口径仍按本次连续计算，中断即清零的语义不变"
   },
   "beta": {
-    "version": "1.0.78-beta",
-    "versionCode": 650,
+    "version": "1.0.79-beta",
+    "versionCode": 651,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
