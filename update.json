@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.23",
-    "versionCode": 595,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.23/Y-PLAYER-1.0.23.apk",
-    "sha256": "5c203b56941acdcdc1d9665effe997615db57846eff557be735b6c74c37bf73a",
-    "notes": "4K 后台优先服务器转码、无片源不冷却、暂停卡片可回等待区；含本周期统计层。"
+    "version": "1.0.53",
+    "versionCode": 625,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.53/Y-PLAYER-1.0.53.apk",
+    "sha256": "da32183c1bdc5cc4ae1bcfcf89e8b8ec056e27c210008491acc2b32547404e84",
+    "notes": "保号账本重构：三段时间显示、增量结算、周期内不清零、完成判定看周期、开始下一个/冷却/新周期提示等一批修复。"
   },
   "beta": {
-    "version": "1.0.23-beta",
-    "versionCode": 595,
+    "version": "1.0.53-beta",
+    "versionCode": 625,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
