@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.2",
-    "versionCode": 574,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.2/Y-PLAYER-1.0.2.apk",
-    "sha256": "fd0edeec557cb570907f0254ea43a141dc70c883e286d99ac1696c5944cc9452",
-    "notes": "更新通道改走 GitHub API 优先，发版即生效；其余与 1.0.1 相同。"
+    "version": "1.0.9",
+    "versionCode": 581,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.9/Y-PLAYER-1.0.9.apk",
+    "sha256": "05f500c7daef9211d0034584953532094dc198dd0820d47fe9f4c60f3960c25f",
+    "notes": "备份链路修好：0KB 修复、加密可选、入口合并、WebDAV 按类型列文件并手动选择。"
   },
   "beta": {
-    "version": "1.0.2-beta",
-    "versionCode": 574,
+    "version": "1.0.9-beta",
+    "versionCode": 581,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
