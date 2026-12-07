@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.76",
-    "versionCode": 648,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.76/Y-PLAYER-1.0.76.apk",
-    "sha256": "6a5fc4f727551f5d4104b08b25105154f609ec6755ef1159cd2d8d4279cb1d0b",
-    "notes": "- 客户端身份预设「Hills 1.12」UA 更新为 `Hills/android 1.12.0-beta.2`（Hills vc 4142），Client/Version 同步"
+    "version": "1.0.77",
+    "versionCode": 649,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.77/Y-PLAYER-1.0.77.apk",
+    "sha256": "b6ca317028b9658bbae84c22f4dde5d79f65b56d56c72b9ffd2f41387d2ad09a",
+    "notes": "- 修复「周期累计已达标却一直显示还差 N 分」：结算判定只试一次，`finish()` 早退后不再重试\n- 现在每拍都尝试结算，`active` 变化由 `finish()` 自身幂等保护\n- 状态行与卡片正文的「本次周期已累计」改用同一实时值，不再相差几秒"
   },
   "beta": {
-    "version": "1.0.76-beta",
-    "versionCode": 648,
+    "version": "1.0.77-beta",
+    "versionCode": 649,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
