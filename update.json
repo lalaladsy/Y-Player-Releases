@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.61",
-    "versionCode": 633,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.61/Y-PLAYER-1.0.61.apk",
-    "sha256": "c3fd908442b9fa9fa8273f1f75a892b1a09392652c6862ec0835b1ab3392bbd5",
-    "notes": "修复后台保号无法启动：系统停 Job 不再取消播放。"
+    "version": "1.0.62",
+    "versionCode": 634,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.62/Y-PLAYER-1.0.62.apk",
+    "sha256": "9bc7330b85e58e9506d9a8f1d85f95d66985f25cd235ba7a7f0f86071320595e",
+    "notes": "继续保号续接时长、Job 路径周期边界、回传失败宽容 3 次、冷却文案、Wi-Fi 切换重排、空源静态兜底。"
   },
   "beta": {
-    "version": "1.0.61-beta",
-    "versionCode": 633,
+    "version": "1.0.62-beta",
+    "versionCode": 634,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
