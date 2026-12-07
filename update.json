@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.79",
-    "versionCode": 651,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.79/Y-PLAYER-1.0.79.apk",
-    "sha256": "18c6fd369051769e5537767f0fcad5fdc60698a36794afaaf6219ac6bd028bc3",
-    "notes": "- 累计口径的「还差」改按本周期剩余计算（原按本轮，出现 600 分需观看却显示还差 597 分）\n- 连续口径仍按本次连续计算，中断即清零的语义不变"
+    "version": "1.0.80",
+    "versionCode": 652,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.80/Y-PLAYER-1.0.80.apk",
+    "sha256": "8766885cb105abde4159081f891612e15fa0a065fa12dbdaa0b209a74fd7b172",
+    "notes": "- 新增换包名版本 `com.YellowGoose.BaiPiao.yplayer`（同签名、可共存、功能一致），构建脚本 `build-yplayer.sh`\n- 旧包内置 `MigrateProvider`：signature 级权限的只读数据出口（`openFile` 流式，避开 Cursor 2MB 限制）\n- 新包首次启动自动迁移：服务器、线路、设置、全部 shared_prefs（含保号）、服务器图标；完成后自动重启\n- 带后缀的构建（beta / 换包名）自动剔除 Provider，避免 authority 冲突\n- 文档 `docs/MIGRATION.md`\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
   },
   "beta": {
-    "version": "1.0.79-beta",
-    "versionCode": 651,
+    "version": "1.0.80-beta",
+    "versionCode": 652,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
