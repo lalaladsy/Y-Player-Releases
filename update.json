@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.18",
-    "versionCode": 590,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.18/Y-PLAYER-1.0.18.apk",
-    "sha256": "e0a4144e61f743827b2fc40011d989cf3a4e51b2ae48dfba126b1de11c78b718",
-    "notes": "手动换片/下一集不再计失败，立即换片并保留累计时长；含 1.0.17 的立即运行不清零、1.0.16 的精确闹钟重试。"
+    "version": "1.0.19",
+    "versionCode": 591,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.19/Y-PLAYER-1.0.19.apk",
+    "sha256": "20fbf68298a394030800d95c26d82bc5d8d4d017c8fba70c222539b1337e516f",
+    "notes": "修复累计时长被 start() 清零的根因：换片/下一集/立即运行都保留已看时长。"
   },
   "beta": {
-    "version": "1.0.18-beta",
-    "versionCode": 590,
+    "version": "1.0.19-beta",
+    "versionCode": 591,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
