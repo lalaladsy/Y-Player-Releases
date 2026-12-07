@@ -1,16 +1,16 @@
 {
   "stable": {
-    "version": "1.0.1",
-    "versionCode": 573,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.1/Y-PLAYER-1.0.1.apk",
-    "sha256": "3068ade1c3b2a329c7c166128c75bf965a5c0559415e79dfa7183a0f58cb2024",
-    "notes": "新增应用内更新通道；其余与 1.0.0 相同（双内核、自动保号、跳过片头片尾）。"
+    "version": "1.0.2",
+    "versionCode": 574,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.2/Y-PLAYER-1.0.2.apk",
+    "sha256": "fd0edeec557cb570907f0254ea43a141dc70c883e286d99ac1696c5944cc9452",
+    "notes": "更新通道改走 GitHub API 优先，发版即生效；其余与 1.0.1 相同。"
   },
   "beta": {
-    "version": "1.0.1-beta",
-    "versionCode": 573,
+    "version": "1.0.2-beta",
+    "versionCode": 574,
     "apkUrl": "",
-    "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta，独立签名），不通过应用内渠道分发。"
+    "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
   "updated": "2026-12-07"
 }
