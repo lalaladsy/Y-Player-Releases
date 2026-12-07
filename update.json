@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.71",
-    "versionCode": 643,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.71/Y-PLAYER-1.0.71.apk",
-    "sha256": "f2997af2a64938b90ca70c289cee3617e2e84a34312f21d7bfdd6adcd1a735f9",
-    "notes": "- 服务器网格「奇数台最后一张被拉成整屏」修复，改为完全按实测高度自适应：\n- 空格占位不参与测高\n- 单卡行保持自身内容高度，不做拉伸\n- 双卡行取两者较大自然高度，去掉固定像素上限\n- 密度、系统字号、不同分辨率都随设备自适应"
+    "version": "1.0.74",
+    "versionCode": 646,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.74/Y-PLAYER-1.0.74.apk",
+    "sha256": "5152c7eb4cb8b52d4a2df23c501476787d98eb1c5e0ea23d3ee70bae374af798",
+    "notes": "- 应用内更新提示改为完整清单：可滚动列出本次更新了哪些功能（取自更新通道 notes）\n- 发布流程新增 `release-channel.sh`：自动把 CHANGELOG 对应版本的条目写进 update.json\n- 服务器网格列数按屏幕宽度自适应：手机 2 列，折叠屏/平板 3–5 列\n- 行高与按钮高度跟随系统字号（上限 1.4 倍），大字不挤压、不截断"
   },
   "beta": {
-    "version": "1.0.71-beta",
-    "versionCode": 643,
+    "version": "1.0.74-beta",
+    "versionCode": 646,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
