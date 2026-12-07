@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.69",
-    "versionCode": 641,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.69/Y-PLAYER-1.0.69.apk",
-    "sha256": "76adb92bb2d81d3f0a1714b7adf537806508f074f0bd5ce5cfc52fa30d4a7754",
-    "notes": "服务器网格长按拖拽换位、备注快捷入口、备份包含图标、重建后重施主题（修磨砂发灰）。"
+    "version": "1.0.71",
+    "versionCode": 643,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.71/Y-PLAYER-1.0.71.apk",
+    "sha256": "f2997af2a64938b90ca70c289cee3617e2e84a34312f21d7bfdd6adcd1a735f9",
+    "notes": "服务器网格奇数台卡片不再被拉长，行高完全按设备实测自适应。"
   },
   "beta": {
-    "version": "1.0.69-beta",
-    "versionCode": 641,
+    "version": "1.0.71-beta",
+    "versionCode": 643,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
