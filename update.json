@@ -4,7 +4,7 @@
     "versionCode": 643,
     "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.71/Y-PLAYER-1.0.71.apk",
     "sha256": "f2997af2a64938b90ca70c289cee3617e2e84a34312f21d7bfdd6adcd1a735f9",
-    "notes": "服务器网格奇数台卡片不再被拉长，行高完全按设备实测自适应。"
+    "notes": "- 服务器网格「奇数台最后一张被拉成整屏」修复，改为完全按实测高度自适应："
   },
   "beta": {
     "version": "1.0.71-beta",
