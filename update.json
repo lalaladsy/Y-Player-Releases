@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.16",
-    "versionCode": 588,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.16/Y-PLAYER-1.0.16.apk",
-    "sha256": "c0e7f39bdeb1ba01d5fb7997bc6afa9eea6bb988ee1a28bbcfce8aec464e7eac",
-    "notes": "保号失败重试补精确闹钟，熄屏时不再被 JobScheduler 延后。"
+    "version": "1.0.17",
+    "versionCode": 589,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.17/Y-PLAYER-1.0.17.apk",
+    "sha256": "4d13f7f5e9743f3fef0dd1dff0d0632b464640db2598408b243c28b9116053a3",
+    "notes": "修复手动「立即运行」清零已累计时长；加上 1.0.16 的精确闹钟重试。"
   },
   "beta": {
-    "version": "1.0.16-beta",
-    "versionCode": 588,
+    "version": "1.0.17-beta",
+    "versionCode": 589,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
