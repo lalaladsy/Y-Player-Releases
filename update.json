@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.74",
-    "versionCode": 646,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.74/Y-PLAYER-1.0.74.apk",
-    "sha256": "5152c7eb4cb8b52d4a2df23c501476787d98eb1c5e0ea23d3ee70bae374af798",
-    "notes": "- 应用内更新提示改为完整清单：可滚动列出本次更新了哪些功能（取自更新通道 notes）\n- 发布流程新增 `release-channel.sh`：自动把 CHANGELOG 对应版本的条目写进 update.json\n- 服务器网格列数按屏幕宽度自适应：手机 2 列，折叠屏/平板 3–5 列\n- 行高与按钮高度跟随系统字号（上限 1.4 倍），大字不挤压、不截断"
+    "version": "1.0.75",
+    "versionCode": 647,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.75/Y-PLAYER-1.0.75.apk",
+    "sha256": "3b05c79b8ff68b31a4bc9b295acbcdd75960656e1a5e10365cca9f24687e58b8",
+    "notes": "- 服务器编辑新增「强制直连（绕过 VPN / 代理）」开关（按服务器保存）\n- 开启后本应用绑定物理网卡（Wi‑Fi 优先，其次移动数据），播放、元数据与后台保号都走直连\n- 播放结束/保号结束自动恢复系统默认网络；没有物理网络或 VPN 锁定模式时自动回退，不阻断播放\n- 日志 `EP_NET force direct bind=...` 可确认是否生效"
   },
   "beta": {
-    "version": "1.0.74-beta",
-    "versionCode": 646,
+    "version": "1.0.75-beta",
+    "versionCode": 647,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
