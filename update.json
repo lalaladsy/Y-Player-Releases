@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.62",
-    "versionCode": 634,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.62/Y-PLAYER-1.0.62.apk",
-    "sha256": "9bc7330b85e58e9506d9a8f1d85f95d66985f25cd235ba7a7f0f86071320595e",
-    "notes": "继续保号续接时长、Job 路径周期边界、回传失败宽容 3 次、冷却文案、Wi-Fi 切换重排、空源静态兜底。"
+    "version": "1.0.69",
+    "versionCode": 641,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.69/Y-PLAYER-1.0.69.apk",
+    "sha256": "76adb92bb2d81d3f0a1714b7adf537806508f074f0bd5ce5cfc52fa30d4a7754",
+    "notes": "服务器网格长按拖拽换位、备注快捷入口、备份包含图标、重建后重施主题（修磨砂发灰）。"
   },
   "beta": {
-    "version": "1.0.62-beta",
-    "versionCode": 634,
+    "version": "1.0.69-beta",
+    "versionCode": 641,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
