@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.179",
-    "versionCode": 656,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179.apk",
-    "sha256": "94921159e1742995c66368cba5ebe9b762e89840e6ac036d666f9f6ab4ae449b",
-    "notes": "- 正式版 / 测试版 / 共存版三者同源同功能\n- **共存版** `com.YellowGoose.YPlayer`：完全独立包名，同签名，可与标准版及上游版本同时安装\n- 更新通道新增 `editions`：同时列出「标准版」「共存版」，应用内由用户自己选择下载哪一个\n- 检查更新弹窗支持选择发行版；选到非本机包名时按钮显示「安装共存版」\n- 内置 Trakt 应用凭证（secret 已内置，Client ID 待填）\n- 换包名迁移：首次启动自动读取旧包全部数据（服务器/线路/设置/prefs/图标）\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
+    "version": "1.0.180",
+    "versionCode": 657,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.180/Y-PLAYER-1.0.180.apk",
+    "sha256": "718756d7e57eaf07b90d7e4ccc598d841ac26a13704cb0822b5894a26dec15ef",
+    "notes": "- **回传不再一失败就判死整轮**：日志里出现过「已看 19639 秒，连续三次 Progress 被拒 → 整轮作废」\n- 上报改为三级降级：完整字段 → 最小字段 → 重开一次播放会话再补进度\n- 本轮只要有一条回传被服务器接受，最终 Stopped 失败也算有效观看\n- 只有「从起播到现在一次都没成功、且超过 10 分钟」才放弃\n- **回传失败不再记失败次数**：不触发 24 小时冷却，保留已看时长，5 分钟后重试\n- **修复结算后同一台被重复拉起**：队列里重复条目 + `nextDue` 尚未落盘就开始下一台，\n- **0 秒卡死提前换片**：45 秒没有任何进度就换下一部（原来要空等 90 秒超时）\n- 「检查更新」同时列出**正式版与共存版**，各自显示版本状态与该版更新内容摘要\n- **已是最新版本也能打开说明页**：可以重新下载安装，或改下另一个发行版（共存版）\n- 更新说明页**每次都显示完整更新内容**，不再只在有新版本时出现\n- 共存版条目附带完整更新日志，不再只写一句「功能一致」\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.179",
-        "versionCode": 656,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179.apk",
-        "sha256": "94921159e1742995c66368cba5ebe9b762e89840e6ac036d666f9f6ab4ae449b",
-        "notes": "- 正式版 / 测试版 / 共存版三者同源同功能\n- **共存版** `com.YellowGoose.YPlayer`：完全独立包名，同签名，可与标准版及上游版本同时安装\n- 更新通道新增 `editions`：同时列出「标准版」「共存版」，应用内由用户自己选择下载哪一个\n- 检查更新弹窗支持选择发行版；选到非本机包名时按钮显示「安装共存版」\n- 内置 Trakt 应用凭证（secret 已内置，Client ID 待填）\n- 换包名迁移：首次启动自动读取旧包全部数据（服务器/线路/设置/prefs/图标）\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+        "version": "1.0.180",
+        "versionCode": 657,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.180/Y-PLAYER-1.0.180.apk",
+        "sha256": "718756d7e57eaf07b90d7e4ccc598d841ac26a13704cb0822b5894a26dec15ef",
+        "notes": "- **回传不再一失败就判死整轮**：日志里出现过「已看 19639 秒，连续三次 Progress 被拒 → 整轮作废」\n- 上报改为三级降级：完整字段 → 最小字段 → 重开一次播放会话再补进度\n- 本轮只要有一条回传被服务器接受，最终 Stopped 失败也算有效观看\n- 只有「从起播到现在一次都没成功、且超过 10 分钟」才放弃\n- **回传失败不再记失败次数**：不触发 24 小时冷却，保留已看时长，5 分钟后重试\n- **修复结算后同一台被重复拉起**：队列里重复条目 + `nextDue` 尚未落盘就开始下一台，\n- **0 秒卡死提前换片**：45 秒没有任何进度就换下一部（原来要空等 90 秒超时）\n- 「检查更新」同时列出**正式版与共存版**，各自显示版本状态与该版更新内容摘要\n- **已是最新版本也能打开说明页**：可以重新下载安装，或改下另一个发行版（共存版）\n- 更新说明页**每次都显示完整更新内容**，不再只在有新版本时出现\n- 共存版条目附带完整更新日志，不再只写一句「功能一致」\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.179",
-        "versionCode": 656,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179-coexist.apk",
-        "sha256": "646e0452b48edc646ed876a63b196b1d40abb4403e2afec4589c28bb42d856e0",
-        "notes": "与标准版功能一致，包名独立，可与上游/其它版本共存。"
+        "version": "1.0.180",
+        "versionCode": 657,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.180/Y-PLAYER-1.0.180-coexist.apk",
+        "sha256": "0040be9c770a981902d0bca5ebe4bc3caf92311ef07d2177784475ac1266f22b",
+        "notes": "- **回传不再一失败就判死整轮**：日志里出现过「已看 19639 秒，连续三次 Progress 被拒 → 整轮作废」\n- 上报改为三级降级：完整字段 → 最小字段 → 重开一次播放会话再补进度\n- 本轮只要有一条回传被服务器接受，最终 Stopped 失败也算有效观看\n- 只有「从起播到现在一次都没成功、且超过 10 分钟」才放弃\n- **回传失败不再记失败次数**：不触发 24 小时冷却，保留已看时长，5 分钟后重试\n- **修复结算后同一台被重复拉起**：队列里重复条目 + `nextDue` 尚未落盘就开始下一台，\n- **0 秒卡死提前换片**：45 秒没有任何进度就换下一部（原来要空等 90 秒超时）\n- 「检查更新」同时列出**正式版与共存版**，各自显示版本状态与该版更新内容摘要\n- **已是最新版本也能打开说明页**：可以重新下载安装，或改下另一个发行版（共存版）\n- 更新说明页**每次都显示完整更新内容**，不再只在有新版本时出现\n- 共存版条目附带完整更新日志，不再只写一句「功能一致」\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.179-beta",
-    "versionCode": 656,
+    "version": "1.0.180-beta",
+    "versionCode": 657,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
