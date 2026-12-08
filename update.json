@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.196",
-    "versionCode": 673,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.196/Y-PLAYER-1.0.196.apk",
-    "sha256": "d6f92ae5fa3065d7f23218989067d283fdf95d4120312d0930915861c12ddaf1",
-    "notes": "· 「继续保号」播不动：已修\n  原因：把已累计的时长当成了播放位置，短剧集直接跳到片尾。\n  现在：从这一集该播的位置开始。\n\n· 「立即运行」一秒完成：已修\n  原因：本周期看够了就立刻判完成，服务器其实没收到记录。\n  现在：这一轮要真播满 30 秒才算完成。\n\n· 安装包精简：去掉误打包的构建文件。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
+    "version": "1.0.197",
+    "versionCode": 674,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.197/Y-PLAYER-1.0.197.apk",
+    "sha256": "ba1d2ec19d8aa34b692bc88f4d2820738fc89a70e14f354acc293925f2a948f7",
+    "notes": "· 更新更稳：下载到的安装包如果不是本应用（包名或版本对不上），会直接拒绝并提示，不会误装。\n\n· 「继续保号」更准：这一轮至少要真播满 30 秒才算完成——之前继续模式下这条没真正生效。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.196",
-        "versionCode": 673,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.196/Y-PLAYER-1.0.196.apk",
-        "sha256": "d6f92ae5fa3065d7f23218989067d283fdf95d4120312d0930915861c12ddaf1",
-        "notes": "· 「继续保号」播不动：已修\n  原因：把已累计的时长当成了播放位置，短剧集直接跳到片尾。\n  现在：从这一集该播的位置开始。\n\n· 「立即运行」一秒完成：已修\n  原因：本周期看够了就立刻判完成，服务器其实没收到记录。\n  现在：这一轮要真播满 30 秒才算完成。\n\n· 安装包精简：去掉误打包的构建文件。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+        "version": "1.0.197",
+        "versionCode": 674,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.197/Y-PLAYER-1.0.197.apk",
+        "sha256": "ba1d2ec19d8aa34b692bc88f4d2820738fc89a70e14f354acc293925f2a948f7",
+        "notes": "· 更新更稳：下载到的安装包如果不是本应用（包名或版本对不上），会直接拒绝并提示，不会误装。\n\n· 「继续保号」更准：这一轮至少要真播满 30 秒才算完成——之前继续模式下这条没真正生效。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.196",
-        "versionCode": 673,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.196/Y-PLAYER-1.0.196-coexist.apk",
-        "sha256": "545d0feba1aa3dc2d21387e87864dc6df0829baca11ed06c27611f54afcb152c",
-        "notes": "· 「继续保号」播不动：已修\n  原因：把已累计的时长当成了播放位置，短剧集直接跳到片尾。\n  现在：从这一集该播的位置开始。\n\n· 「立即运行」一秒完成：已修\n  原因：本周期看够了就立刻判完成，服务器其实没收到记录。\n  现在：这一轮要真播满 30 秒才算完成。\n\n· 安装包精简：去掉误打包的构建文件。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.197",
+        "versionCode": 674,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.197/Y-PLAYER-1.0.197-coexist.apk",
+        "sha256": "dfad1ba1768559fa802e57c50a597c721bbe16e8fce069ffe0a8a532a8fc1942",
+        "notes": "· 更新更稳：下载到的安装包如果不是本应用（包名或版本对不上），会直接拒绝并提示，不会误装。\n\n· 「继续保号」更准：这一轮至少要真播满 30 秒才算完成——之前继续模式下这条没真正生效。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.196-beta",
-    "versionCode": 673,
+    "version": "1.0.197-beta",
+    "versionCode": 674,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
