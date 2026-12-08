@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.197",
-    "versionCode": 674,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.197/Y-PLAYER-1.0.197.apk",
-    "sha256": "ba1d2ec19d8aa34b692bc88f4d2820738fc89a70e14f354acc293925f2a948f7",
-    "notes": "· 更新更稳：下载到的安装包如果不是本应用（包名或版本对不上），会直接拒绝并提示，不会误装。\n\n· 「继续保号」更准：这一轮至少要真播满 30 秒才算完成——之前继续模式下这条没真正生效。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
+    "version": "1.0.198",
+    "versionCode": 675,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.198/Y-PLAYER-1.0.198.apk",
+    "sha256": "c6f273981d1f45922b7b1be8dafd853be4adf49bb5fa11ed3fa00c674702cc7b",
+    "notes": "· 定时备份现在必须设密码\n  以前开启定时备份，会把服务器账号和登录状态以明文传到网盘。现在开启前会先要求设一个密码，\n  密码只存在本机；没设密码就不会自动上传。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.197",
-        "versionCode": 674,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.197/Y-PLAYER-1.0.197.apk",
-        "sha256": "ba1d2ec19d8aa34b692bc88f4d2820738fc89a70e14f354acc293925f2a948f7",
-        "notes": "· 更新更稳：下载到的安装包如果不是本应用（包名或版本对不上），会直接拒绝并提示，不会误装。\n\n· 「继续保号」更准：这一轮至少要真播满 30 秒才算完成——之前继续模式下这条没真正生效。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+        "version": "1.0.198",
+        "versionCode": 675,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.198/Y-PLAYER-1.0.198.apk",
+        "sha256": "c6f273981d1f45922b7b1be8dafd853be4adf49bb5fa11ed3fa00c674702cc7b",
+        "notes": "· 定时备份现在必须设密码\n  以前开启定时备份，会把服务器账号和登录状态以明文传到网盘。现在开启前会先要求设一个密码，\n  密码只存在本机；没设密码就不会自动上传。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.197",
-        "versionCode": 674,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.197/Y-PLAYER-1.0.197-coexist.apk",
-        "sha256": "dfad1ba1768559fa802e57c50a597c721bbe16e8fce069ffe0a8a532a8fc1942",
-        "notes": "· 更新更稳：下载到的安装包如果不是本应用（包名或版本对不上），会直接拒绝并提示，不会误装。\n\n· 「继续保号」更准：这一轮至少要真播满 30 秒才算完成——之前继续模式下这条没真正生效。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.198",
+        "versionCode": 675,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.198/Y-PLAYER-1.0.198-coexist.apk",
+        "sha256": "f2e978759ed16459f2a085b0b5c2875eb140a093ad26a900d4471bfdd8301a9b",
+        "notes": "· 定时备份现在必须设密码\n  以前开启定时备份，会把服务器账号和登录状态以明文传到网盘。现在开启前会先要求设一个密码，\n  密码只存在本机；没设密码就不会自动上传。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.197-beta",
-    "versionCode": 674,
+    "version": "1.0.198-beta",
+    "versionCode": 675,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
