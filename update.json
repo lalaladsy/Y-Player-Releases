@@ -4,7 +4,7 @@
     "versionCode": 679,
     "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.202/Y-PLAYER-1.0.202.apk",
     "sha256": "684d4920a02f86bd9ae160b85d8a34a57f598556ec013d81f5d6a7e9eeae9acf",
-    "notes": "· 封面加载提速\n  以前每张封面都要重新握手一次连接，而且缓存只留一天，第二天打开就全部重下。\n  现在：连接复用、并发从 6 提到 8、缓存有效期延长到 7 天。\n  另外缓存过期时不再让格子空着等——先把旧封面显示出来，新图在后台悄悄换。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
+    "notes": "· 封面加载提速\n  以前每张封面都要重新握手一次连接，而且缓存只留一天，第二天打开就全部重下。\n  现在：连接复用、并发从 6 提到 8、缓存有效期延长到 7 天。\n  另外缓存过期时不再让格子空着等——先把旧封面显示出来，新图在后台悄悄换。\n\n历史版本：https://github.com/lalaladsy/Y-Player-Releases/releases",
     "editions": [
       {
         "id": "standard",
@@ -14,7 +14,7 @@
         "versionCode": 679,
         "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.202/Y-PLAYER-1.0.202.apk",
         "sha256": "684d4920a02f86bd9ae160b85d8a34a57f598556ec013d81f5d6a7e9eeae9acf",
-        "notes": "· 封面加载提速\n  以前每张封面都要重新握手一次连接，而且缓存只留一天，第二天打开就全部重下。\n  现在：连接复用、并发从 6 提到 8、缓存有效期延长到 7 天。\n  另外缓存过期时不再让格子空着等——先把旧封面显示出来，新图在后台悄悄换。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+        "notes": "· 封面加载提速\n  以前每张封面都要重新握手一次连接，而且缓存只留一天，第二天打开就全部重下。\n  现在：连接复用、并发从 6 提到 8、缓存有效期延长到 7 天。\n  另外缓存过期时不再让格子空着等——先把旧封面显示出来，新图在后台悄悄换。\n\n历史版本：https://github.com/lalaladsy/Y-Player-Releases/releases"
       },
       {
         "id": "coexist",
@@ -24,7 +24,7 @@
         "versionCode": 679,
         "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.202/Y-PLAYER-1.0.202-coexist.apk",
         "sha256": "7661a891015909469a4be3122523b933d564a5de3e943373713121419ff8280c",
-        "notes": "· 封面加载提速\n  以前每张封面都要重新握手一次连接，而且缓存只留一天，第二天打开就全部重下。\n  现在：连接复用、并发从 6 提到 8、缓存有效期延长到 7 天。\n  另外缓存过期时不再让格子空着等——先把旧封面显示出来，新图在后台悄悄换。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "notes": "· 封面加载提速\n  以前每张封面都要重新握手一次连接，而且缓存只留一天，第二天打开就全部重下。\n  现在：连接复用、并发从 6 提到 8、缓存有效期延长到 7 天。\n  另外缓存过期时不再让格子空着等——先把旧封面显示出来，新图在后台悄悄换。\n\n历史版本：https://github.com/lalaladsy/Y-Player-Releases/releases\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
