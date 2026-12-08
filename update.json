@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.193",
-    "versionCode": 670,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.193/Y-PLAYER-1.0.193.apk",
-    "sha256": "a9c6a06267cd5e7a59b370b9879a3677a0efa7910b61e6e7b83a7df83e5fffce",
-    "notes": "- `syncQueue()`：把 `failuntil > now` 的台从队列里摘掉（以前只是不往队列里补，\n- 失败结算写进 `failuntil` 之后立刻从队列摘一次，避免「排队中 + 冷却」的中间态\n- `rebuild()` 构建「排队中」时跳过冷却中的台，让它们落进「无法观看」区\n- 分区标题改为「无法观看 / 冷却中（到点自动重试）」\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
+    "version": "1.0.195",
+    "versionCode": 672,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.195/Y-PLAYER-1.0.195.apk",
+    "sha256": "f8a0fcd7a12c3da94930d848b779870475600e30ebb1a6e037348f057c70a330",
+    "notes": "- 26 台启用服务器的状态字段与分区归属一致，没有孤儿/矛盾数据\n- 「到点自动开跑」实测通过（把一台的 `due` 改到过去，应用启动 1 秒内自己跑起来）\n- 精确闹钟可用（`canScheduleExactAlarms()=true`），闹钟已排到下一个到期日\n- JobScheduler persisted 任务在队列里，进程被杀后能恢复\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.193",
-        "versionCode": 670,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.193/Y-PLAYER-1.0.193.apk",
-        "sha256": "a9c6a06267cd5e7a59b370b9879a3677a0efa7910b61e6e7b83a7df83e5fffce",
-        "notes": "- `syncQueue()`：把 `failuntil > now` 的台从队列里摘掉（以前只是不往队列里补，\n- 失败结算写进 `failuntil` 之后立刻从队列摘一次，避免「排队中 + 冷却」的中间态\n- `rebuild()` 构建「排队中」时跳过冷却中的台，让它们落进「无法观看」区\n- 分区标题改为「无法观看 / 冷却中（到点自动重试）」\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+        "version": "1.0.195",
+        "versionCode": 672,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.195/Y-PLAYER-1.0.195.apk",
+        "sha256": "f8a0fcd7a12c3da94930d848b779870475600e30ebb1a6e037348f057c70a330",
+        "notes": "- 26 台启用服务器的状态字段与分区归属一致，没有孤儿/矛盾数据\n- 「到点自动开跑」实测通过（把一台的 `due` 改到过去，应用启动 1 秒内自己跑起来）\n- 精确闹钟可用（`canScheduleExactAlarms()=true`），闹钟已排到下一个到期日\n- JobScheduler persisted 任务在队列里，进程被杀后能恢复\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.193",
-        "versionCode": 670,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.193/Y-PLAYER-1.0.193-coexist.apk",
-        "sha256": "76235b7809750ab8bfc20dc912ea0bf4099f7edd963862f3bdd9bb3a4e378d82",
-        "notes": "- `syncQueue()`：把 `failuntil > now` 的台从队列里摘掉（以前只是不往队列里补，\n- 失败结算写进 `failuntil` 之后立刻从队列摘一次，避免「排队中 + 冷却」的中间态\n- `rebuild()` 构建「排队中」时跳过冷却中的台，让它们落进「无法观看」区\n- 分区标题改为「无法观看 / 冷却中（到点自动重试）」\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.195",
+        "versionCode": 672,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.195/Y-PLAYER-1.0.195-coexist.apk",
+        "sha256": "8dd125355e1ed1a803c85134fdeac092ab4ac0edbb9a1452762018dbfed61221",
+        "notes": "- 26 台启用服务器的状态字段与分区归属一致，没有孤儿/矛盾数据\n- 「到点自动开跑」实测通过（把一台的 `due` 改到过去，应用启动 1 秒内自己跑起来）\n- 精确闹钟可用（`canScheduleExactAlarms()=true`），闹钟已排到下一个到期日\n- JobScheduler persisted 任务在队列里，进程被杀后能恢复\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.193-beta",
-    "versionCode": 670,
+    "version": "1.0.195-beta",
+    "versionCode": 672,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
