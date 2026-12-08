@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.199",
-    "versionCode": 676,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.199/Y-PLAYER-1.0.199.apk",
-    "sha256": "5ab039800e9d86dd69bbfb4e5396db7b982a8ba5318e085ca2c015827c31e75a",
-    "notes": "· 播放器里的「字幕延迟」现在真的能用了\n  以前那个位置写着「音频延迟 / 画面比例…」，点下去只弹一个信息框，什么也调不了。\n  现在改成字幕延迟，-3 秒到 +3 秒可调，mpv 内核下实时生效；Exo 内核会提示你切内核。\n\n· 缓冲说明修正：设置里写的范围和实际行为对齐了（10–90 秒）。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
+    "version": "1.0.200",
+    "versionCode": 677,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.200/Y-PLAYER-1.0.200.apk",
+    "sha256": "819779074963fac0e833732de134eccef2f5d0837b1d9cfb229cf25ac0349c03",
+    "notes": "· 新增「章节跳转」\n  播放时点「播放速度」那个菜单，现在多了「章节…」。片源自带章节的话，\n  会列出每一章的名字和时间，点哪跳哪，不用再拖进度条盲找。\n  没有章节信息的片源，会直接告诉你没有。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.199",
-        "versionCode": 676,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.199/Y-PLAYER-1.0.199.apk",
-        "sha256": "5ab039800e9d86dd69bbfb4e5396db7b982a8ba5318e085ca2c015827c31e75a",
-        "notes": "· 播放器里的「字幕延迟」现在真的能用了\n  以前那个位置写着「音频延迟 / 画面比例…」，点下去只弹一个信息框，什么也调不了。\n  现在改成字幕延迟，-3 秒到 +3 秒可调，mpv 内核下实时生效；Exo 内核会提示你切内核。\n\n· 缓冲说明修正：设置里写的范围和实际行为对齐了（10–90 秒）。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+        "version": "1.0.200",
+        "versionCode": 677,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.200/Y-PLAYER-1.0.200.apk",
+        "sha256": "819779074963fac0e833732de134eccef2f5d0837b1d9cfb229cf25ac0349c03",
+        "notes": "· 新增「章节跳转」\n  播放时点「播放速度」那个菜单，现在多了「章节…」。片源自带章节的话，\n  会列出每一章的名字和时间，点哪跳哪，不用再拖进度条盲找。\n  没有章节信息的片源，会直接告诉你没有。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.199",
-        "versionCode": 676,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.199/Y-PLAYER-1.0.199-coexist.apk",
-        "sha256": "0b3feb7eb454d057698d2bf123238569919a622bad31376430b15311ab57f9e3",
-        "notes": "· 播放器里的「字幕延迟」现在真的能用了\n  以前那个位置写着「音频延迟 / 画面比例…」，点下去只弹一个信息框，什么也调不了。\n  现在改成字幕延迟，-3 秒到 +3 秒可调，mpv 内核下实时生效；Exo 内核会提示你切内核。\n\n· 缓冲说明修正：设置里写的范围和实际行为对齐了（10–90 秒）。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.200",
+        "versionCode": 677,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.200/Y-PLAYER-1.0.200-coexist.apk",
+        "sha256": "89b024b928485cba1e32494fffb70aeaa4e974872e5cbde17977d9eb891af717",
+        "notes": "· 新增「章节跳转」\n  播放时点「播放速度」那个菜单，现在多了「章节…」。片源自带章节的话，\n  会列出每一章的名字和时间，点哪跳哪，不用再拖进度条盲找。\n  没有章节信息的片源，会直接告诉你没有。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.199-beta",
-    "versionCode": 676,
+    "version": "1.0.200-beta",
+    "versionCode": 677,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
