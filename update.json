@@ -4,7 +4,7 @@
     "versionCode": 673,
     "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.196/Y-PLAYER-1.0.196.apk",
     "sha256": "d6f92ae5fa3065d7f23218989067d283fdf95d4120312d0930915861c12ddaf1",
-    "notes": "这个版本修了保号时几处让人头疼的毛病。\n\n· 修好了「继续保号」播不动的问题\n如果你要求看 120 分钟，但一部剧只有 22 分钟，中途停下再点「继续保号」，\n以前它会直接从第 30 分钟开始播——剧才 22 分钟，等于一开头就播完了，\n然后就一直换集、一直失败。现在改成从这一集正常的位置开始播。\n\n· 修好了「点运行一秒钟就显示完成」的问题\n有时候点「立即运行」，很快就显示本周期已完成，但服务器那边其实没收到多少观看记录，\n等于没保住号。现在要求真的播够 30 秒，才算这一轮完成。\n\n· 安装包瘦身\n去掉了一批误打包进去的构建文件，体积小了一点。\n\n如果你之前用「继续保号」老是失败，这版值得更新。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
+    "notes": "· 「继续保号」播不动：已修\n  原因：把已累计的时长当成了播放位置，短剧集直接跳到片尾。\n  现在：从这一集该播的位置开始。\n\n· 「立即运行」一秒完成：已修\n  原因：本周期看够了就立刻判完成，服务器其实没收到记录。\n  现在：这一轮要真播满 30 秒才算完成。\n\n· 安装包精简：去掉误打包的构建文件。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
     "editions": [
       {
         "id": "standard",
@@ -14,7 +14,7 @@
         "versionCode": 673,
         "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.196/Y-PLAYER-1.0.196.apk",
         "sha256": "d6f92ae5fa3065d7f23218989067d283fdf95d4120312d0930915861c12ddaf1",
-        "notes": "这个版本修了保号时几处让人头疼的毛病。\n\n· 修好了「继续保号」播不动的问题\n如果你要求看 120 分钟，但一部剧只有 22 分钟，中途停下再点「继续保号」，\n以前它会直接从第 30 分钟开始播——剧才 22 分钟，等于一开头就播完了，\n然后就一直换集、一直失败。现在改成从这一集正常的位置开始播。\n\n· 修好了「点运行一秒钟就显示完成」的问题\n有时候点「立即运行」，很快就显示本周期已完成，但服务器那边其实没收到多少观看记录，\n等于没保住号。现在要求真的播够 30 秒，才算这一轮完成。\n\n· 安装包瘦身\n去掉了一批误打包进去的构建文件，体积小了一点。\n\n如果你之前用「继续保号」老是失败，这版值得更新。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+        "notes": "· 「继续保号」播不动：已修\n  原因：把已累计的时长当成了播放位置，短剧集直接跳到片尾。\n  现在：从这一集该播的位置开始。\n\n· 「立即运行」一秒完成：已修\n  原因：本周期看够了就立刻判完成，服务器其实没收到记录。\n  现在：这一轮要真播满 30 秒才算完成。\n\n· 安装包精简：去掉误打包的构建文件。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
       },
       {
         "id": "coexist",
@@ -24,7 +24,7 @@
         "versionCode": 673,
         "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.196/Y-PLAYER-1.0.196-coexist.apk",
         "sha256": "545d0feba1aa3dc2d21387e87864dc6df0829baca11ed06c27611f54afcb152c",
-        "notes": "这个版本修了保号时几处让人头疼的毛病。\n\n· 修好了「继续保号」播不动的问题\n如果你要求看 120 分钟，但一部剧只有 22 分钟，中途停下再点「继续保号」，\n以前它会直接从第 30 分钟开始播——剧才 22 分钟，等于一开头就播完了，\n然后就一直换集、一直失败。现在改成从这一集正常的位置开始播。\n\n· 修好了「点运行一秒钟就显示完成」的问题\n有时候点「立即运行」，很快就显示本周期已完成，但服务器那边其实没收到多少观看记录，\n等于没保住号。现在要求真的播够 30 秒，才算这一轮完成。\n\n· 安装包瘦身\n去掉了一批误打包进去的构建文件，体积小了一点。\n\n如果你之前用「继续保号」老是失败，这版值得更新。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "notes": "· 「继续保号」播不动：已修\n  原因：把已累计的时长当成了播放位置，短剧集直接跳到片尾。\n  现在：从这一集该播的位置开始。\n\n· 「立即运行」一秒完成：已修\n  原因：本周期看够了就立刻判完成，服务器其实没收到记录。\n  现在：这一轮要真播满 30 秒才算完成。\n\n· 安装包精简：去掉误打包的构建文件。\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
