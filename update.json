@@ -1,14 +1,36 @@
 {
   "stable": {
-    "version": "1.0.81",
-    "versionCode": 654,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.81/Y-PLAYER-1.0.81.apk",
-    "sha256": "b9fa4da4f33b7dd3174107d48179f5b1d916da47cf52b2c711ec3bdf415883a6",
-    "notes": "- 内置 Trakt 应用凭证：用户无需自己申请 client_id，点一下即可连接自己的账号\n- Trakt 会话随备份/迁移以明文传输，落地后用目标包 Keystore 重新加密；\n- 换包名版本 `com.YellowGoose.BaiPiao.yplayer` 与全量数据自动迁移\n- 备份与迁移均排除不可跨包的 KeyStore 密文文件\n- 迁移失败时给出明确提示与手动备份路径\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+    "version": "1.0.179",
+    "versionCode": 655,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179.apk",
+    "sha256": "8b8391aa2711a14285a8a7194093ada72e50ec348c0df42c5e842232a5fc51dd",
+    "notes": "- 正式版 / 测试版 / 共存版三者同源同功能\n- **共存版** `com.YellowGoose.YPlayer`：完全独立包名，同签名，可与标准版及上游版本同时安装\n- 更新通道新增 `editions`：同时列出「标准版」「共存版」，应用内由用户自己选择下载哪一个\n- 检查更新弹窗支持选择发行版；选到非本机包名时按钮显示「安装共存版」\n- 内置 Trakt 应用凭证（secret 已内置，Client ID 待填）\n- 换包名迁移：首次启动自动读取旧包全部数据（服务器/线路/设置/prefs/图标）\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
+    "editions": [
+      {
+        "id": "standard",
+        "name": "标准版",
+        "packageName": "com.YellowGoose.BaiPiao",
+        "version": "1.0.179",
+        "versionCode": 655,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179.apk",
+        "sha256": "8b8391aa2711a14285a8a7194093ada72e50ec348c0df42c5e842232a5fc51dd",
+        "notes": "- 正式版 / 测试版 / 共存版三者同源同功能\n- **共存版** `com.YellowGoose.YPlayer`：完全独立包名，同签名，可与标准版及上游版本同时安装\n- 更新通道新增 `editions`：同时列出「标准版」「共存版」，应用内由用户自己选择下载哪一个\n- 检查更新弹窗支持选择发行版；选到非本机包名时按钮显示「安装共存版」\n- 内置 Trakt 应用凭证（secret 已内置，Client ID 待填）\n- 换包名迁移：首次启动自动读取旧包全部数据（服务器/线路/设置/prefs/图标）\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
+      },
+      {
+        "id": "coexist",
+        "name": "共存版（独立包名）",
+        "packageName": "com.YellowGoose.YPlayer",
+        "version": "1.0.179",
+        "versionCode": 655,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179-coexist.apk",
+        "sha256": "66fff3ee8d9c0acbe1fc551afce7dc7e151d9f7503cd1de10e5e7d08a5fe7b4e",
+        "notes": "与标准版功能一致，包名独立，可与上游/其它版本共存。"
+      }
+    ]
   },
   "beta": {
-    "version": "1.0.81-beta",
-    "versionCode": 654,
+    "version": "1.0.179-beta",
+    "versionCode": 655,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
