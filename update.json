@@ -3,7 +3,7 @@
     "version": "1.0.179",
     "versionCode": 655,
     "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179.apk",
-    "sha256": "7560b8badbb4e5d4c900aa847248099b10e73651e188109e2095ce0c97e4a4c0",
+    "sha256": "0892cad50eb7e2a82b24ec5ec6b76eee620204a9b838fe6b00f7246c54ee6bf0",
     "notes": "- 正式版 / 测试版 / 共存版三者同源同功能\n- **共存版** `com.YellowGoose.YPlayer`：完全独立包名，同签名，可与标准版及上游版本同时安装\n- 更新通道新增 `editions`：同时列出「标准版」「共存版」，应用内由用户自己选择下载哪一个\n- 检查更新弹窗支持选择发行版；选到非本机包名时按钮显示「安装共存版」\n- 内置 Trakt 应用凭证（secret 已内置，Client ID 待填）\n- 换包名迁移：首次启动自动读取旧包全部数据（服务器/线路/设置/prefs/图标）\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md",
     "editions": [
       {
@@ -13,7 +13,7 @@
         "version": "1.0.179",
         "versionCode": 655,
         "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179.apk",
-        "sha256": "7560b8badbb4e5d4c900aa847248099b10e73651e188109e2095ce0c97e4a4c0",
+        "sha256": "0892cad50eb7e2a82b24ec5ec6b76eee620204a9b838fe6b00f7246c54ee6bf0",
         "notes": "- 正式版 / 测试版 / 共存版三者同源同功能\n- **共存版** `com.YellowGoose.YPlayer`：完全独立包名，同签名，可与标准版及上游版本同时安装\n- 更新通道新增 `editions`：同时列出「标准版」「共存版」，应用内由用户自己选择下载哪一个\n- 检查更新弹窗支持选择发行版；选到非本机包名时按钮显示「安装共存版」\n- 内置 Trakt 应用凭证（secret 已内置，Client ID 待填）\n- 换包名迁移：首次启动自动读取旧包全部数据（服务器/线路/设置/prefs/图标）\n\n完整版本时间线：https://github.com/lalaladsy/Y-Player/blob/yamada/2.7x/docs/RELEASES.md"
       },
       {
@@ -23,7 +23,7 @@
         "version": "1.0.179",
         "versionCode": 655,
         "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.179/Y-PLAYER-1.0.179-coexist.apk",
-        "sha256": "23401242c594367dfa6897702147495a0b8b6bb58cd8613f36c0dd5eb6cb796e",
+        "sha256": "9b058418954a11a07f4c6d1f9e5dc51d9ee99b87e47ce59fadd042c33958d3f6",
         "notes": "与标准版功能一致，包名独立，可与上游/其它版本共存。"
       }
     ]
