@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.205",
-    "versionCode": 682,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.205/Y-PLAYER-1.0.205.apk",
-    "sha256": "2009ba94265eb8dbbac240572c059fd57b5b842fec017b65bbe02687e740141b",
-    "notes": "· 服务器面板：线路和故障转移都能直接点\n  展开面板，顶部是三行：「管理媒体库」「服务器线路」「故障转移」。\n  点「服务器线路」直接弹线路列表，选哪条切哪条，不用跳页面；\n  故障转移是单独的开关，就一行，不跟线路混。\n\n· 媒体库管理能打开了\n  之前打开是空白。现在直接用首页已经加载好的媒体库清单，不再等一次网络请求。\n  左边眼睛切显示/隐藏，按住右边把手拖动排序。",
+    "version": "1.0.206",
+    "versionCode": 683,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.206/Y-PLAYER-1.0.206.apk",
+    "sha256": "9a8ac6faaa57ca76448fd3cd32259e49de5db57ce39180fd80af21e3e8163ef1",
+    "notes": "· 故障转移开关现在点得动了\n  之前如果设置里开了「全局故障转移」，面板上的单台开关会变灰、点了没反应。\n  现在照样能点：点一下会先解除全局，再按这次点击设置这一台。",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.205",
-        "versionCode": 682,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.205/Y-PLAYER-1.0.205.apk",
-        "sha256": "2009ba94265eb8dbbac240572c059fd57b5b842fec017b65bbe02687e740141b",
-        "notes": "· 服务器面板：线路和故障转移都能直接点\n  展开面板，顶部是三行：「管理媒体库」「服务器线路」「故障转移」。\n  点「服务器线路」直接弹线路列表，选哪条切哪条，不用跳页面；\n  故障转移是单独的开关，就一行，不跟线路混。\n\n· 媒体库管理能打开了\n  之前打开是空白。现在直接用首页已经加载好的媒体库清单，不再等一次网络请求。\n  左边眼睛切显示/隐藏，按住右边把手拖动排序。"
+        "version": "1.0.206",
+        "versionCode": 683,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.206/Y-PLAYER-1.0.206.apk",
+        "sha256": "9a8ac6faaa57ca76448fd3cd32259e49de5db57ce39180fd80af21e3e8163ef1",
+        "notes": "· 故障转移开关现在点得动了\n  之前如果设置里开了「全局故障转移」，面板上的单台开关会变灰、点了没反应。\n  现在照样能点：点一下会先解除全局，再按这次点击设置这一台。"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.205",
-        "versionCode": 682,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.205/Y-PLAYER-1.0.205-coexist.apk",
-        "sha256": "24fd4eeb6de3f5ee1f78ac86bc980d3dc7d62936bf5bf844dcd5bd61b8ba57f8",
-        "notes": "· 服务器面板：线路和故障转移都能直接点\n  展开面板，顶部是三行：「管理媒体库」「服务器线路」「故障转移」。\n  点「服务器线路」直接弹线路列表，选哪条切哪条，不用跳页面；\n  故障转移是单独的开关，就一行，不跟线路混。\n\n· 媒体库管理能打开了\n  之前打开是空白。现在直接用首页已经加载好的媒体库清单，不再等一次网络请求。\n  左边眼睛切显示/隐藏，按住右边把手拖动排序。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.206",
+        "versionCode": 683,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.206/Y-PLAYER-1.0.206-coexist.apk",
+        "sha256": "ed69c608bbf76acd0e8e06fa0dbb572eee783be01441bbfcd6b23f33ed8b2d50",
+        "notes": "· 故障转移开关现在点得动了\n  之前如果设置里开了「全局故障转移」，面板上的单台开关会变灰、点了没反应。\n  现在照样能点：点一下会先解除全局，再按这次点击设置这一台。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.205-beta",
-    "versionCode": 682,
+    "version": "1.0.206-beta",
+    "versionCode": 683,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
