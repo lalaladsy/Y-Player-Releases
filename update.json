@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.211",
-    "versionCode": 688,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.211/Y-PLAYER-1.0.211.apk",
-    "sha256": "c6d85d9e933b3fa761a2fad0093100aee24455deea57bd414411ae831749e868",
-    "notes": "· 线路列表改成独立格子\n  以前是一堆小字挤在一起，不好点也不好认。现在每条线路是独立的圆角块：\n  字号 16、行高 56、按下有反馈，使用中的那条高亮并带勾。\n  服务器列表也统一成同样的样式。\n\n· 修了「管理线路」闪退\n  点「管理线路…」会崩，原因是选中的行被移出列表后界面还拿着旧引用去算位置。\n  现在引用失效就当作没选中，不会崩了。",
+    "version": "1.0.212",
+    "versionCode": 689,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.212/Y-PLAYER-1.0.212.apk",
+    "sha256": "a47258454bf32c93a27ab7e9e692a8c5e3d8f3e9df4189a2bd63070da6429480",
+    "notes": "· 故障转移：第一个请求也走「上次跑通的那条」\n  以前选中故障转移后，每次请求还是先撞主线路 —— 主线路一挂，每个请求都要白等一次超时。\n  现在直接从上次成功的那条发；它不行才按顺序往下试，成功了就换回来。\n  顺带把一次最多试 3 条放宽到 6 条，线路多的机器不会漏。",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.211",
-        "versionCode": 688,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.211/Y-PLAYER-1.0.211.apk",
-        "sha256": "c6d85d9e933b3fa761a2fad0093100aee24455deea57bd414411ae831749e868",
-        "notes": "· 线路列表改成独立格子\n  以前是一堆小字挤在一起，不好点也不好认。现在每条线路是独立的圆角块：\n  字号 16、行高 56、按下有反馈，使用中的那条高亮并带勾。\n  服务器列表也统一成同样的样式。\n\n· 修了「管理线路」闪退\n  点「管理线路…」会崩，原因是选中的行被移出列表后界面还拿着旧引用去算位置。\n  现在引用失效就当作没选中，不会崩了。"
+        "version": "1.0.212",
+        "versionCode": 689,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.212/Y-PLAYER-1.0.212.apk",
+        "sha256": "a47258454bf32c93a27ab7e9e692a8c5e3d8f3e9df4189a2bd63070da6429480",
+        "notes": "· 故障转移：第一个请求也走「上次跑通的那条」\n  以前选中故障转移后，每次请求还是先撞主线路 —— 主线路一挂，每个请求都要白等一次超时。\n  现在直接从上次成功的那条发；它不行才按顺序往下试，成功了就换回来。\n  顺带把一次最多试 3 条放宽到 6 条，线路多的机器不会漏。"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.211",
-        "versionCode": 688,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.211/Y-PLAYER-1.0.211-coexist.apk",
-        "sha256": "9bc7b0e5a4b9a08146a342909d9d29600311e1a5bc482f95baa68592a5e238cf",
-        "notes": "· 线路列表改成独立格子\n  以前是一堆小字挤在一起，不好点也不好认。现在每条线路是独立的圆角块：\n  字号 16、行高 56、按下有反馈，使用中的那条高亮并带勾。\n  服务器列表也统一成同样的样式。\n\n· 修了「管理线路」闪退\n  点「管理线路…」会崩，原因是选中的行被移出列表后界面还拿着旧引用去算位置。\n  现在引用失效就当作没选中，不会崩了。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.212",
+        "versionCode": 689,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.212/Y-PLAYER-1.0.212-coexist.apk",
+        "sha256": "30896770eb69b44e776336dd153103ecd2589d8483d853f3d9be83ddd26a6156",
+        "notes": "· 故障转移：第一个请求也走「上次跑通的那条」\n  以前选中故障转移后，每次请求还是先撞主线路 —— 主线路一挂，每个请求都要白等一次超时。\n  现在直接从上次成功的那条发；它不行才按顺序往下试，成功了就换回来。\n  顺带把一次最多试 3 条放宽到 6 条，线路多的机器不会漏。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.211-beta",
-    "versionCode": 688,
+    "version": "1.0.212-beta",
+    "versionCode": 689,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
