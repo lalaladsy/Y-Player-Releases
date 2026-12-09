@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.208",
-    "versionCode": 685,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.208/Y-PLAYER-1.0.208.apk",
-    "sha256": "e53ff295f078674bbe52349ef1a408ae968dcf48936c75a7f77bbbff3eccd907",
-    "notes": "· 服务器线路改成面板内展开（跟 Hills 一样）\n  点「服务器线路」不再跳页面，直接在这个面板里展开：第一项「故障转移」，\n  下面是主线路和每条备用线路，最底下「管理线路…」。\n  点哪条线路就切哪条，面板自动收起。\n\n· 选「故障转移」= 按顺序挨个试\n  选中它以后，请求按 主线路 → 备用 1 → 备用 2 … 的顺序试，谁先通就用谁。\n  上次跑通的那条会优先试，不用每次都先撞一遍挂掉的主线路。",
+    "version": "1.0.209",
+    "versionCode": 686,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.209/Y-PLAYER-1.0.209.apk",
+    "sha256": "f91fed92f2930c41b4e8f5ec4997868bc74af915a02f9e2e3fa78f33c59beb5e",
+    "notes": "· 修了「服务器线路」子视图的高度\n  展开时面板把服务器数量当成了线路行数，结果撑成整屏、下面一大片空白。\n  现在按实际线路条数算高度（最多 8 行，多了滚动），面板刚好包住内容。",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.208",
-        "versionCode": 685,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.208/Y-PLAYER-1.0.208.apk",
-        "sha256": "e53ff295f078674bbe52349ef1a408ae968dcf48936c75a7f77bbbff3eccd907",
-        "notes": "· 服务器线路改成面板内展开（跟 Hills 一样）\n  点「服务器线路」不再跳页面，直接在这个面板里展开：第一项「故障转移」，\n  下面是主线路和每条备用线路，最底下「管理线路…」。\n  点哪条线路就切哪条，面板自动收起。\n\n· 选「故障转移」= 按顺序挨个试\n  选中它以后，请求按 主线路 → 备用 1 → 备用 2 … 的顺序试，谁先通就用谁。\n  上次跑通的那条会优先试，不用每次都先撞一遍挂掉的主线路。"
+        "version": "1.0.209",
+        "versionCode": 686,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.209/Y-PLAYER-1.0.209.apk",
+        "sha256": "f91fed92f2930c41b4e8f5ec4997868bc74af915a02f9e2e3fa78f33c59beb5e",
+        "notes": "· 修了「服务器线路」子视图的高度\n  展开时面板把服务器数量当成了线路行数，结果撑成整屏、下面一大片空白。\n  现在按实际线路条数算高度（最多 8 行，多了滚动），面板刚好包住内容。"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.208",
-        "versionCode": 685,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.208/Y-PLAYER-1.0.208-coexist.apk",
-        "sha256": "727b87da92218ab6f5a68b195440437db9cfdd5cd69d231ccc91c09ff1d3a72f",
-        "notes": "· 服务器线路改成面板内展开（跟 Hills 一样）\n  点「服务器线路」不再跳页面，直接在这个面板里展开：第一项「故障转移」，\n  下面是主线路和每条备用线路，最底下「管理线路…」。\n  点哪条线路就切哪条，面板自动收起。\n\n· 选「故障转移」= 按顺序挨个试\n  选中它以后，请求按 主线路 → 备用 1 → 备用 2 … 的顺序试，谁先通就用谁。\n  上次跑通的那条会优先试，不用每次都先撞一遍挂掉的主线路。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.209",
+        "versionCode": 686,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.209/Y-PLAYER-1.0.209-coexist.apk",
+        "sha256": "80ad5b643db0aaf48bea155f23c0ee84c986eda28c5eacd2f447c754b7640b43",
+        "notes": "· 修了「服务器线路」子视图的高度\n  展开时面板把服务器数量当成了线路行数，结果撑成整屏、下面一大片空白。\n  现在按实际线路条数算高度（最多 8 行，多了滚动），面板刚好包住内容。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.208-beta",
-    "versionCode": 685,
+    "version": "1.0.209-beta",
+    "versionCode": 686,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
