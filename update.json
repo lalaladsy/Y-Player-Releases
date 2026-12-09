@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.212",
-    "versionCode": 689,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.212/Y-PLAYER-1.0.212.apk",
-    "sha256": "a47258454bf32c93a27ab7e9e692a8c5e3d8f3e9df4189a2bd63070da6429480",
-    "notes": "· 故障转移：第一个请求也走「上次跑通的那条」\n  以前选中故障转移后，每次请求还是先撞主线路 —— 主线路一挂，每个请求都要白等一次超时。\n  现在直接从上次成功的那条发；它不行才按顺序往下试，成功了就换回来。\n  顺带把一次最多试 3 条放宽到 6 条，线路多的机器不会漏。",
+    "version": "1.0.213",
+    "versionCode": 690,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.213/Y-PLAYER-1.0.213.apk",
+    "sha256": "f8c171cbedcd40369d4286869eab72a66d2d534d427dd4db817cf6f759a3cf91",
+    "notes": "· 新增四款主题\n  设置 → 主题风格里多了四个：\n\n  深空蓝 —— 近黑深蓝 + 电光蓝，影视平台那种冷峻\n  暖砂 —— 纸感暖白 + 焦糖橙，看久了不累\n  极光 —— 深紫黑 + 青绿品红辉光，最抓眼的一个\n  森林 —— 墨绿 + 薄荷，长时间挂着最舒服\n\n  每款都有日夜两套，跟着「主题」那个明暗开关走。\n  夜间模式才是它们的主场，建议切过去看看。",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.212",
-        "versionCode": 689,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.212/Y-PLAYER-1.0.212.apk",
-        "sha256": "a47258454bf32c93a27ab7e9e692a8c5e3d8f3e9df4189a2bd63070da6429480",
-        "notes": "· 故障转移：第一个请求也走「上次跑通的那条」\n  以前选中故障转移后，每次请求还是先撞主线路 —— 主线路一挂，每个请求都要白等一次超时。\n  现在直接从上次成功的那条发；它不行才按顺序往下试，成功了就换回来。\n  顺带把一次最多试 3 条放宽到 6 条，线路多的机器不会漏。"
+        "version": "1.0.213",
+        "versionCode": 690,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.213/Y-PLAYER-1.0.213.apk",
+        "sha256": "f8c171cbedcd40369d4286869eab72a66d2d534d427dd4db817cf6f759a3cf91",
+        "notes": "· 新增四款主题\n  设置 → 主题风格里多了四个：\n\n  深空蓝 —— 近黑深蓝 + 电光蓝，影视平台那种冷峻\n  暖砂 —— 纸感暖白 + 焦糖橙，看久了不累\n  极光 —— 深紫黑 + 青绿品红辉光，最抓眼的一个\n  森林 —— 墨绿 + 薄荷，长时间挂着最舒服\n\n  每款都有日夜两套，跟着「主题」那个明暗开关走。\n  夜间模式才是它们的主场，建议切过去看看。"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.212",
-        "versionCode": 689,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.212/Y-PLAYER-1.0.212-coexist.apk",
-        "sha256": "30896770eb69b44e776336dd153103ecd2589d8483d853f3d9be83ddd26a6156",
-        "notes": "· 故障转移：第一个请求也走「上次跑通的那条」\n  以前选中故障转移后，每次请求还是先撞主线路 —— 主线路一挂，每个请求都要白等一次超时。\n  现在直接从上次成功的那条发；它不行才按顺序往下试，成功了就换回来。\n  顺带把一次最多试 3 条放宽到 6 条，线路多的机器不会漏。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.213",
+        "versionCode": 690,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.213/Y-PLAYER-1.0.213-coexist.apk",
+        "sha256": "f7b83cae0e42ade11e1b4c956b7a13a663316526eb340ed97f0e3c31c03cf777",
+        "notes": "· 新增四款主题\n  设置 → 主题风格里多了四个：\n\n  深空蓝 —— 近黑深蓝 + 电光蓝，影视平台那种冷峻\n  暖砂 —— 纸感暖白 + 焦糖橙，看久了不累\n  极光 —— 深紫黑 + 青绿品红辉光，最抓眼的一个\n  森林 —— 墨绿 + 薄荷，长时间挂着最舒服\n\n  每款都有日夜两套，跟着「主题」那个明暗开关走。\n  夜间模式才是它们的主场，建议切过去看看。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.212-beta",
-    "versionCode": 689,
+    "version": "1.0.213-beta",
+    "versionCode": 690,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
