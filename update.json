@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.204",
-    "versionCode": 681,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.204/Y-PLAYER-1.0.204.apk",
-    "sha256": "98beae5ee9c747a657e6a86c5acc9cc66d9194de95a2d617607a3bc14705242d",
-    "notes": "· 服务器面板改成两个入口\n  展开后顶部现在是「管理媒体库」「服务器线路」，跟 Hills 一样。\n  服务器列表还在下面，切换照旧。\n\n· 新增媒体库管理\n  面板里点「管理媒体库」：左边眼睛点一下隐藏/显示某个库，按住右边把手拖动改顺序。\n  隐藏的库首页就不再出现。\n\n· 故障转移独立出来了\n  它不再塞在「服务器线路」页里，而是服务器自己的开关（服务器编辑页），设置里还有个全局开关。\n  线路页现在只管选线路。\n\n· 故障转移真的生效了\n  以前它只在你点「检查连接」时切线路，浏览、播放、回传全都不走；\n  现在这些请求失败时也会自动换到其它可用线路。",
+    "version": "1.0.205",
+    "versionCode": 682,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.205/Y-PLAYER-1.0.205.apk",
+    "sha256": "2009ba94265eb8dbbac240572c059fd57b5b842fec017b65bbe02687e740141b",
+    "notes": "· 服务器面板：线路和故障转移都能直接点\n  展开面板，顶部是三行：「管理媒体库」「服务器线路」「故障转移」。\n  点「服务器线路」直接弹线路列表，选哪条切哪条，不用跳页面；\n  故障转移是单独的开关，就一行，不跟线路混。\n\n· 媒体库管理能打开了\n  之前打开是空白。现在直接用首页已经加载好的媒体库清单，不再等一次网络请求。\n  左边眼睛切显示/隐藏，按住右边把手拖动排序。",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.204",
-        "versionCode": 681,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.204/Y-PLAYER-1.0.204.apk",
-        "sha256": "98beae5ee9c747a657e6a86c5acc9cc66d9194de95a2d617607a3bc14705242d",
-        "notes": "· 服务器面板改成两个入口\n  展开后顶部现在是「管理媒体库」「服务器线路」，跟 Hills 一样。\n  服务器列表还在下面，切换照旧。\n\n· 新增媒体库管理\n  面板里点「管理媒体库」：左边眼睛点一下隐藏/显示某个库，按住右边把手拖动改顺序。\n  隐藏的库首页就不再出现。\n\n· 故障转移独立出来了\n  它不再塞在「服务器线路」页里，而是服务器自己的开关（服务器编辑页），设置里还有个全局开关。\n  线路页现在只管选线路。\n\n· 故障转移真的生效了\n  以前它只在你点「检查连接」时切线路，浏览、播放、回传全都不走；\n  现在这些请求失败时也会自动换到其它可用线路。"
+        "version": "1.0.205",
+        "versionCode": 682,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.205/Y-PLAYER-1.0.205.apk",
+        "sha256": "2009ba94265eb8dbbac240572c059fd57b5b842fec017b65bbe02687e740141b",
+        "notes": "· 服务器面板：线路和故障转移都能直接点\n  展开面板，顶部是三行：「管理媒体库」「服务器线路」「故障转移」。\n  点「服务器线路」直接弹线路列表，选哪条切哪条，不用跳页面；\n  故障转移是单独的开关，就一行，不跟线路混。\n\n· 媒体库管理能打开了\n  之前打开是空白。现在直接用首页已经加载好的媒体库清单，不再等一次网络请求。\n  左边眼睛切显示/隐藏，按住右边把手拖动排序。"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.204",
-        "versionCode": 681,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.204/Y-PLAYER-1.0.204-coexist.apk",
-        "sha256": "76d3f294ff82f8025a9b83f8ebb63c6d06de266c72638a2de519d77cf95556f3",
-        "notes": "· 服务器面板改成两个入口\n  展开后顶部现在是「管理媒体库」「服务器线路」，跟 Hills 一样。\n  服务器列表还在下面，切换照旧。\n\n· 新增媒体库管理\n  面板里点「管理媒体库」：左边眼睛点一下隐藏/显示某个库，按住右边把手拖动改顺序。\n  隐藏的库首页就不再出现。\n\n· 故障转移独立出来了\n  它不再塞在「服务器线路」页里，而是服务器自己的开关（服务器编辑页），设置里还有个全局开关。\n  线路页现在只管选线路。\n\n· 故障转移真的生效了\n  以前它只在你点「检查连接」时切线路，浏览、播放、回传全都不走；\n  现在这些请求失败时也会自动换到其它可用线路。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.205",
+        "versionCode": 682,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.205/Y-PLAYER-1.0.205-coexist.apk",
+        "sha256": "24fd4eeb6de3f5ee1f78ac86bc980d3dc7d62936bf5bf844dcd5bd61b8ba57f8",
+        "notes": "· 服务器面板：线路和故障转移都能直接点\n  展开面板，顶部是三行：「管理媒体库」「服务器线路」「故障转移」。\n  点「服务器线路」直接弹线路列表，选哪条切哪条，不用跳页面；\n  故障转移是单独的开关，就一行，不跟线路混。\n\n· 媒体库管理能打开了\n  之前打开是空白。现在直接用首页已经加载好的媒体库清单，不再等一次网络请求。\n  左边眼睛切显示/隐藏，按住右边把手拖动排序。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.204-beta",
-    "versionCode": 681,
+    "version": "1.0.205-beta",
+    "versionCode": 682,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
