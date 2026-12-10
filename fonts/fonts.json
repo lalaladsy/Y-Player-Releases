@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "note": "Y Player 在线字体包。APK 内置三款，其余按需下载；文件与 sha256 对应本仓库 fonts/ 目录。",
+  "fonts": [
+    {"file": "ZCOOLKuaiLe-Regular.ttf", "name": "站酷快乐体", "size": 1514968, "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d", "desc": "圆润活泼，标题/数字都很跳"},
+    {"file": "LXGWMarkerGothic-Regular.ttf", "name": "霞鹜漫黑", "size": 3621732, "sha256": "60465c8df4a5089667bf6614723e9267396d22a9c6899a3808f0192d5fe46b1b", "desc": "马克笔手写，1.8 万字覆盖"},
+    {"file": "MaShanZheng-Regular.ttf", "name": "马善政毛笔楷", "size": 5857936, "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb", "desc": "毛笔楷，正经里带手写味"},
+    {"file": "ZhiMangXing-Regular.ttf", "name": "志莽行书", "size": 4063532, "sha256": "644e0cae9b40f0b10ab729a01bd32032e3973bac22be3dccae01bf6ae7fde969", "desc": "行书，飘逸"},
+    {"file": "LiuJianMaoCao-Regular.ttf", "name": "柳建毛草", "size": 4951804, "sha256": "cab396b91a5b7c0b4005a35891180d06e6751f5ac261fe680aec65c1ae209033", "desc": "狂草，认字全靠缘分"},
+    {"file": "ZCOOLQingKeHuangYou-Regular.ttf", "name": "站酷庆科黄油体", "size": 8328684, "sha256": "54f0c0df4308cd74cd0f2fd3494ae054dbc4a1fd6fa7d71f4807eb4cdd8b4136", "desc": "黄油块感，超粗标题"}
+  ]
+}
