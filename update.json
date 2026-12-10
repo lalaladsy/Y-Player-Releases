@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.216",
-    "versionCode": 693,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.216/Y-PLAYER-1.0.216.apk",
-    "sha256": "4383d9d2effd72e5eddb45d9dc2c607fc6d7e08bc53f23796cee3f9ee1018c84",
-    "notes": "· 设置页改成五个入口\n  以前十几项平铺一页，找东西要滑半天。现在只有五行：\n  外观 / 播放与网络 / 自动保号 / 数据与同步 / 关于\n  点进去才是具体设置，每页顶部有返回箭头。\n\n· 内置三款字体\n  设置 → 外观 → 字体，直接能选：\n  得意黑（斜切、抓眼）\n  霞鹜文楷（楷体手写感，适合正文）\n  霞鹜文楷等宽（中英文对齐，看数字表格舒服）\n  不用再自己下载导入。\n\n· 导入字体可以起名字\n  导入时弹框让你命名，列表里就用这个名字显示，不再是那串文件名。",
+    "version": "1.0.221",
+    "versionCode": 698,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.221/Y-PLAYER-1.0.221.apk",
+    "sha256": "1dc43bee22e0a4421ff149b571fc00f3ac4b76dea725071519e88bbddd69e21e",
+    "notes": "· 字体不用再自己找了\n\n设置 → 外观 → 字体，多了「在线字体」一栏。点一款直接下，下完立刻生效：\n\n站酷快乐体（1.5 MB，圆润活泼，标题好看）\n霞鹜漫黑（3.6 MB，马克笔手写，字最全）\n马善政毛笔楷（5.9 MB，毛笔楷）\n志莽行书（4.1 MB，行书）\n柳建毛草（4.9 MB，狂草）\n站酷庆科黄油体（8.3 MB，超粗标题）\n\n下载过就存在手机里，之后没网也能用。\n\n· 自己导入的字体可以存多款了\n\n以前只能放一款，导第二个会把第一个顶掉。现在导多少款都行，\n在字体列表里各自一行，不要了可以在「管理导入的字体」里单独删。\n\n· 安装包小了一圈\n\n字体改成按需下载，安装包从 52 MB 回到 39 MB。\n\n· 设置标题长按可切换部分入口的显示状态\n\n设置页最上面的「设置」两个字，按住五秒，可以把部分入口收起来，\n再长按一次恢复。",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.216",
-        "versionCode": 693,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.216/Y-PLAYER-1.0.216.apk",
-        "sha256": "4383d9d2effd72e5eddb45d9dc2c607fc6d7e08bc53f23796cee3f9ee1018c84",
-        "notes": "· 设置页改成五个入口\n  以前十几项平铺一页，找东西要滑半天。现在只有五行：\n  外观 / 播放与网络 / 自动保号 / 数据与同步 / 关于\n  点进去才是具体设置，每页顶部有返回箭头。\n\n· 内置三款字体\n  设置 → 外观 → 字体，直接能选：\n  得意黑（斜切、抓眼）\n  霞鹜文楷（楷体手写感，适合正文）\n  霞鹜文楷等宽（中英文对齐，看数字表格舒服）\n  不用再自己下载导入。\n\n· 导入字体可以起名字\n  导入时弹框让你命名，列表里就用这个名字显示，不再是那串文件名。"
+        "version": "1.0.221",
+        "versionCode": 698,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.221/Y-PLAYER-1.0.221.apk",
+        "sha256": "1dc43bee22e0a4421ff149b571fc00f3ac4b76dea725071519e88bbddd69e21e",
+        "notes": "· 字体不用再自己找了\n\n设置 → 外观 → 字体，多了「在线字体」一栏。点一款直接下，下完立刻生效：\n\n站酷快乐体（1.5 MB，圆润活泼，标题好看）\n霞鹜漫黑（3.6 MB，马克笔手写，字最全）\n马善政毛笔楷（5.9 MB，毛笔楷）\n志莽行书（4.1 MB，行书）\n柳建毛草（4.9 MB，狂草）\n站酷庆科黄油体（8.3 MB，超粗标题）\n\n下载过就存在手机里，之后没网也能用。\n\n· 自己导入的字体可以存多款了\n\n以前只能放一款，导第二个会把第一个顶掉。现在导多少款都行，\n在字体列表里各自一行，不要了可以在「管理导入的字体」里单独删。\n\n· 安装包小了一圈\n\n字体改成按需下载，安装包从 52 MB 回到 39 MB。\n\n· 设置标题长按可切换部分入口的显示状态\n\n设置页最上面的「设置」两个字，按住五秒，可以把部分入口收起来，\n再长按一次恢复。"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.216",
-        "versionCode": 693,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.216/Y-PLAYER-1.0.216-coexist.apk",
-        "sha256": "a488e41fe20d87a69abfe66838b36aa12cfcbddc1fbc3e173a29cec3bb162626",
-        "notes": "· 设置页改成五个入口\n  以前十几项平铺一页，找东西要滑半天。现在只有五行：\n  外观 / 播放与网络 / 自动保号 / 数据与同步 / 关于\n  点进去才是具体设置，每页顶部有返回箭头。\n\n· 内置三款字体\n  设置 → 外观 → 字体，直接能选：\n  得意黑（斜切、抓眼）\n  霞鹜文楷（楷体手写感，适合正文）\n  霞鹜文楷等宽（中英文对齐，看数字表格舒服）\n  不用再自己下载导入。\n\n· 导入字体可以起名字\n  导入时弹框让你命名，列表里就用这个名字显示，不再是那串文件名。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.221",
+        "versionCode": 698,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.221/Y-PLAYER-1.0.221-coexist.apk",
+        "sha256": "c7b9d999672bb7f750bb8e0d7f26fd5656f6425e574bcc364123860058d1237a",
+        "notes": "· 字体不用再自己找了\n\n设置 → 外观 → 字体，多了「在线字体」一栏。点一款直接下，下完立刻生效：\n\n站酷快乐体（1.5 MB，圆润活泼，标题好看）\n霞鹜漫黑（3.6 MB，马克笔手写，字最全）\n马善政毛笔楷（5.9 MB，毛笔楷）\n志莽行书（4.1 MB，行书）\n柳建毛草（4.9 MB，狂草）\n站酷庆科黄油体（8.3 MB，超粗标题）\n\n下载过就存在手机里，之后没网也能用。\n\n· 自己导入的字体可以存多款了\n\n以前只能放一款，导第二个会把第一个顶掉。现在导多少款都行，\n在字体列表里各自一行，不要了可以在「管理导入的字体」里单独删。\n\n· 安装包小了一圈\n\n字体改成按需下载，安装包从 52 MB 回到 39 MB。\n\n· 设置标题长按可切换部分入口的显示状态\n\n设置页最上面的「设置」两个字，按住五秒，可以把部分入口收起来，\n再长按一次恢复。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.216-beta",
-    "versionCode": 693,
+    "version": "1.0.221-beta",
+    "versionCode": 698,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
