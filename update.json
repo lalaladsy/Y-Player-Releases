@@ -1,30 +1,30 @@
 {
   "stable": {
-    "version": "1.0.226",
-    "versionCode": 703,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.226/Y-PLAYER-1.0.226.apk",
-    "sha256": "44a0b38e0ac65362a9f60947f2c04c2fcef8ae2baf54b00eb86c0f30aa30ad49",
-    "notes": "## 1.0.226\n\n### 液态玻璃主题修正\n\n上一版玻璃卡片有几处显示问题，这版集中修掉：\n\n- **卡片一会儿透一会儿白** —— 面板自带的 92% 白底被反复设回来，盖住了玻璃效果。现在每次绘制都会确保清掉。\n- **同一页上透下白** —— 服务器列表的卡片底色不统一，现在整页一致。\n- **底栏出现方框** —— 两个原因：面板的平台投影一直没关掉（清理代码写在了走不到的路径里），以及下拉时系统画的拉伸光晕。现在投影归零，光晕也关了。\n\n### 其他\n\n- 列表滚动更顺，卡片不再闪",
+    "version": "1.0.228",
+    "versionCode": 705,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.228/Y-PLAYER-1.0.228.apk",
+    "sha256": "1d3ea2e8aca666b1ad8c11b5b7a69efcf19a1d0625e97570861ff25a305d9e6c",
+    "notes": "## 1.0.228\n\n### 服务器状态判断更准\n\n之前只要「登录不上」就标红，导致 token 过期时所有服务器一起变红，看起来像全挂了。\n\n现在改成只看**能不能连上**：\n\n- **连不上**（DNS 失败 / 连接超时 / 被拒绝）→ 标红\n- **连得上但 token 过期**（返回 401）→ 保持正常，点一下重新登录即可\n- **连得上但接口不支持**（返回 404/500）→ 保持正常\n\n判断连通性靠 HTTP 建连，不走 ICMP —— 禁 ping 的服务器照样能正常显示。\n\n### 启动时探测全部服务器\n\n每次启动会给所有服务器探一次连通性，能立刻看出哪些不可用。探测用的是带 token 的普通请求，**不发登录请求**，不会产生登录提醒。\n\n### 其他\n\n- 启动时并发数从 3 提到 6，90 多台服务器出结果更快",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.226",
-        "versionCode": 703,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.226/Y-PLAYER-1.0.226.apk",
-        "sha256": "44a0b38e0ac65362a9f60947f2c04c2fcef8ae2baf54b00eb86c0f30aa30ad49",
-        "notes": "## 1.0.226\n\n### 液态玻璃主题修正\n\n上一版玻璃卡片有几处显示问题，这版集中修掉：\n\n- **卡片一会儿透一会儿白** —— 面板自带的 92% 白底被反复设回来，盖住了玻璃效果。现在每次绘制都会确保清掉。\n- **同一页上透下白** —— 服务器列表的卡片底色不统一，现在整页一致。\n- **底栏出现方框** —— 两个原因：面板的平台投影一直没关掉（清理代码写在了走不到的路径里），以及下拉时系统画的拉伸光晕。现在投影归零，光晕也关了。\n\n### 其他\n\n- 列表滚动更顺，卡片不再闪"
+        "version": "1.0.228",
+        "versionCode": 705,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.228/Y-PLAYER-1.0.228.apk",
+        "sha256": "1d3ea2e8aca666b1ad8c11b5b7a69efcf19a1d0625e97570861ff25a305d9e6c",
+        "notes": "## 1.0.228\n\n### 服务器状态判断更准\n\n之前只要「登录不上」就标红，导致 token 过期时所有服务器一起变红，看起来像全挂了。\n\n现在改成只看**能不能连上**：\n\n- **连不上**（DNS 失败 / 连接超时 / 被拒绝）→ 标红\n- **连得上但 token 过期**（返回 401）→ 保持正常，点一下重新登录即可\n- **连得上但接口不支持**（返回 404/500）→ 保持正常\n\n判断连通性靠 HTTP 建连，不走 ICMP —— 禁 ping 的服务器照样能正常显示。\n\n### 启动时探测全部服务器\n\n每次启动会给所有服务器探一次连通性，能立刻看出哪些不可用。探测用的是带 token 的普通请求，**不发登录请求**，不会产生登录提醒。\n\n### 其他\n\n- 启动时并发数从 3 提到 6，90 多台服务器出结果更快"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.226",
-        "versionCode": 703,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.226/Y-PLAYER-1.0.226-coexist.apk",
-        "sha256": "b540d92a33f0dda7f22d08a520ccba81ea38436f9727ca8b51c672280ffc3a96",
-        "notes": "## 1.0.226\n\n### 液态玻璃主题修正\n\n上一版玻璃卡片有几处显示问题，这版集中修掉：\n\n- **卡片一会儿透一会儿白** —— 面板自带的 92% 白底被反复设回来，盖住了玻璃效果。现在每次绘制都会确保清掉。\n- **同一页上透下白** —— 服务器列表的卡片底色不统一，现在整页一致。\n- **底栏出现方框** —— 两个原因：面板的平台投影一直没关掉（清理代码写在了走不到的路径里），以及下拉时系统画的拉伸光晕。现在投影归零，光晕也关了。\n\n### 其他\n\n- 列表滚动更顺，卡片不再闪\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.228",
+        "versionCode": 705,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.228/Y-PLAYER-1.0.228-coexist.apk",
+        "sha256": "0cb291ea5d7ae39721c24167df3e54e31880deba96edd8b52d370a96d8292db1",
+        "notes": "## 1.0.228\n\n### 服务器状态判断更准\n\n之前只要「登录不上」就标红，导致 token 过期时所有服务器一起变红，看起来像全挂了。\n\n现在改成只看**能不能连上**：\n\n- **连不上**（DNS 失败 / 连接超时 / 被拒绝）→ 标红\n- **连得上但 token 过期**（返回 401）→ 保持正常，点一下重新登录即可\n- **连得上但接口不支持**（返回 404/500）→ 保持正常\n\n判断连通性靠 HTTP 建连，不走 ICMP —— 禁 ping 的服务器照样能正常显示。\n\n### 启动时探测全部服务器\n\n每次启动会给所有服务器探一次连通性，能立刻看出哪些不可用。探测用的是带 token 的普通请求，**不发登录请求**，不会产生登录提醒。\n\n### 其他\n\n- 启动时并发数从 3 提到 6，90 多台服务器出结果更快\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
       }
     ]
   },
