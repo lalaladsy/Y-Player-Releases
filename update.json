@@ -1,39 +1,39 @@
 {
   "stable": {
-    "version": "1.0.232",
-    "versionCode": 709,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.232/Y-PLAYER-1.0.232.apk",
-    "sha256": "229e98d517c45d5d4f5b9da198f2e843988a93fd9258b7c6255c52383756573a",
-    "notes": "## 1.0.232\n\n### 修一个周期状态显示不对的问题\n\n有些服务器本周期累计时长其实已经够了，卡片却还显示「等待开始」，\n不会变成「本次周期观看已完成」。\n\n原因是后台播放被系统打断（进程被回收、更新应用、手动停止）时，\n只把已看时长累加进去，**没有判断是否已经看够**。于是数据里留下\n「已累计 17 分 16 秒 / 需要 17 分 0 秒」这种状态，却始终不标记完成。\n\n现在四处都补上了判断：\n\n- 播放被系统打断时\n- 手动换片时\n- 播放卡住被看门狗结束时时\n- **点「立即运行」开跑之前**（已经够就直接结账，不再白跑一轮）\n\n另外启动时会自动修复历史数据里这种状态，不用手动清缓存。\n\n### 界面兜底\n\n即使完成标记因为意外没写进去，只要累计时长达到要求，\n卡片也会正确显示「本次周期观看已完成」。",
+    "version": "1.0.233",
+    "versionCode": 710,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.233/Y-PLAYER-1.0.233.apk",
+    "sha256": "79d22cbe5728d64e2a1636bfcbbe47a1faf78b50fd9c81c8f298f3e1791501fb",
+    "notes": "## 1.0.233\n\n### 修一个后台播放的闪退\n\n保号跑着跑着，播放器会突然闪退。\n\n原因是后台心跳在回调进度之后，如果这一轮刚好够时长了，那边会立刻把这一轮\n结算掉并释放播放器。控制权回到心跳循环里，播放器已经没了，再往下取播放状态\n就崩了。\n\n现在心跳进门先抓一份播放器快照，整段都用快照；每次回调之后都检查这一轮\n是否已经结束，结束了就立刻收手，不再往下走。\n\n### 顺带\n\n这一版没有功能改动，只是稳定性修复。",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.232",
-        "versionCode": 709,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.232/Y-PLAYER-1.0.232.apk",
-        "sha256": "229e98d517c45d5d4f5b9da198f2e843988a93fd9258b7c6255c52383756573a",
-        "notes": "## 1.0.232\n\n### 修一个周期状态显示不对的问题\n\n有些服务器本周期累计时长其实已经够了，卡片却还显示「等待开始」，\n不会变成「本次周期观看已完成」。\n\n原因是后台播放被系统打断（进程被回收、更新应用、手动停止）时，\n只把已看时长累加进去，**没有判断是否已经看够**。于是数据里留下\n「已累计 17 分 16 秒 / 需要 17 分 0 秒」这种状态，却始终不标记完成。\n\n现在四处都补上了判断：\n\n- 播放被系统打断时\n- 手动换片时\n- 播放卡住被看门狗结束时时\n- **点「立即运行」开跑之前**（已经够就直接结账，不再白跑一轮）\n\n另外启动时会自动修复历史数据里这种状态，不用手动清缓存。\n\n### 界面兜底\n\n即使完成标记因为意外没写进去，只要累计时长达到要求，\n卡片也会正确显示「本次周期观看已完成」。"
+        "version": "1.0.233",
+        "versionCode": 710,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.233/Y-PLAYER-1.0.233.apk",
+        "sha256": "79d22cbe5728d64e2a1636bfcbbe47a1faf78b50fd9c81c8f298f3e1791501fb",
+        "notes": "## 1.0.233\n\n### 修一个后台播放的闪退\n\n保号跑着跑着，播放器会突然闪退。\n\n原因是后台心跳在回调进度之后，如果这一轮刚好够时长了，那边会立刻把这一轮\n结算掉并释放播放器。控制权回到心跳循环里，播放器已经没了，再往下取播放状态\n就崩了。\n\n现在心跳进门先抓一份播放器快照，整段都用快照；每次回调之后都检查这一轮\n是否已经结束，结束了就立刻收手，不再往下走。\n\n### 顺带\n\n这一版没有功能改动，只是稳定性修复。"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.232",
-        "versionCode": 709,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.232/Y-PLAYER-1.0.232-coexist.apk",
-        "sha256": "31d99dd2d5d356184e7ca314aeb453bc28edf9734af698a4cbc2012f57739820",
-        "notes": "## 1.0.232\n\n### 修一个周期状态显示不对的问题\n\n有些服务器本周期累计时长其实已经够了，卡片却还显示「等待开始」，\n不会变成「本次周期观看已完成」。\n\n原因是后台播放被系统打断（进程被回收、更新应用、手动停止）时，\n只把已看时长累加进去，**没有判断是否已经看够**。于是数据里留下\n「已累计 17 分 16 秒 / 需要 17 分 0 秒」这种状态，却始终不标记完成。\n\n现在四处都补上了判断：\n\n- 播放被系统打断时\n- 手动换片时\n- 播放卡住被看门狗结束时时\n- **点「立即运行」开跑之前**（已经够就直接结账，不再白跑一轮）\n\n另外启动时会自动修复历史数据里这种状态，不用手动清缓存。\n\n### 界面兜底\n\n即使完成标记因为意外没写进去，只要累计时长达到要求，\n卡片也会正确显示「本次周期观看已完成」。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版/上游版本同时安装。"
+        "version": "1.0.233",
+        "versionCode": 710,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.233/Y-PLAYER-1.0.233-coexist.apk",
+        "sha256": "c4c77eec8c1235fff2fcd7b891f17ab89652b240ee2f4684d6c6fce566481280",
+        "notes": "## 1.0.233\n\n### 修一个后台播放的闪退\n\n保号跑着跑着，播放器会突然闪退。\n\n原因是后台心跳在回调进度之后，如果这一轮刚好够时长了，那边会立刻把这一轮\n结算掉并释放播放器。控制权回到心跳循环里，播放器已经没了，再往下取播放状态\n就崩了。\n\n现在心跳进门先抓一份播放器快照，整段都用快照；每次回调之后都检查这一轮\n是否已经结束，结束了就立刻收手，不再往下走。\n\n### 顺带\n\n这一版没有功能改动，只是稳定性修复。\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.232-beta",
-    "versionCode": 709,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.232/Y-PLAYER-1.0.232-beta.apk",
-    "sha256": "72e74bbffd4a6e17a1563331ce66b48ff50add691005bc0f240c1b8ace9b21df",
+    "version": "1.0.233-beta",
+    "versionCode": 710,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.233/Y-PLAYER-1.0.233-beta.apk",
+    "sha256": "1f3889360a720793806d91a5bbc72f4d7bf0eeb9d6bb7fe434cbede2aed13585",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
