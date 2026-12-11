@@ -1,12 +1,339 @@
 {
-  "version": 1,
-  "note": "Y Player 在线字体包。APK 内置三款，其余按需下载；文件与 sha256 对应本仓库 fonts/ 目录。",
-  "fonts": [
-    {"file": "ZCOOLKuaiLe-Regular.ttf", "name": "站酷快乐体", "size": 1514968, "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d", "desc": "圆润活泼，标题/数字都很跳"},
-    {"file": "LXGWMarkerGothic-Regular.ttf", "name": "霞鹜漫黑", "size": 3621732, "sha256": "60465c8df4a5089667bf6614723e9267396d22a9c6899a3808f0192d5fe46b1b", "desc": "马克笔手写，1.8 万字覆盖"},
-    {"file": "MaShanZheng-Regular.ttf", "name": "马善政毛笔楷", "size": 5857936, "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb", "desc": "毛笔楷，正经里带手写味"},
-    {"file": "ZhiMangXing-Regular.ttf", "name": "志莽行书", "size": 4063532, "sha256": "644e0cae9b40f0b10ab729a01bd32032e3973bac22be3dccae01bf6ae7fde969", "desc": "行书，飘逸"},
-    {"file": "LiuJianMaoCao-Regular.ttf", "name": "柳建毛草", "size": 4951804, "sha256": "cab396b91a5b7c0b4005a35891180d06e6751f5ac261fe680aec65c1ae209033", "desc": "狂草，认字全靠缘分"},
-    {"file": "ZCOOLQingKeHuangYou-Regular.ttf", "name": "站酷庆科黄油体", "size": 8328684, "sha256": "54f0c0df4308cd74cd0f2fd3494ae054dbc4a1fd6fa7d71f4807eb4cdd8b4136", "desc": "黄油块感，超粗标题"}
-  ]
+ "version": 2,
+ "note": "Y Player 在线字体包 v2。APK 内置三款，其余按需下载；文件与 sha256 对应本仓库 fonts/ 目录。日系分组字体缺简体字形，只适合日文内容，界面中文会缺字。",
+ "fonts": [
+  {
+   "file": "ChironGoRoundTC.ttf",
+   "name": "寒蝉全圆体 TC",
+   "desc": "圆润可变字重，繁中",
+   "group": "正文",
+   "size": 3916328,
+   "sizeText": "3.7 MB",
+   "sha256": "5dd5d6725aab07f9e5774a16123d40adc118270335366b368a95b2df0bca5369"
+  },
+  {
+   "file": "ChironHeiHK.ttf",
+   "name": "寒蝉全圆黑 HK",
+   "desc": "可变字重，港式黑体",
+   "group": "正文",
+   "size": 2505504,
+   "sizeText": "2.4 MB",
+   "sha256": "16ff755300ac89159783438d8d922131f7389d7217e7caf3ceed45912bc35a15"
+  },
+  {
+   "file": "LXGWFasmartGothic.ttf",
+   "name": "霞鹜尚智黑",
+   "desc": "中性黑体，UI 通用",
+   "group": "正文",
+   "size": 1537768,
+   "sizeText": "1.5 MB",
+   "sha256": "9970951e0b4f7b55cee46548ec87e1680d5e3b1e8f5da9f778efbbbcaaf1fd05"
+  },
+  {
+   "file": "LXGWFasmartGothicCL.ttf",
+   "name": "霞鹜尚智黑 CL",
+   "desc": "简体优先，字量精简",
+   "group": "正文",
+   "size": 4182662,
+   "sizeText": "4.0 MB",
+   "sha256": "ff0284d5a62b7bf0df6ab09f7dcab38cc2bf8a5bd03b705ca2d363c6a77ee8c0"
+  },
+  {
+   "file": "LXGWWenKai-Regular.ttf",
+   "name": "霞鹜文楷",
+   "desc": "楷体骨架，笔画温润，长文最耐读",
+   "group": "正文",
+   "size": 3421916,
+   "sizeText": "3.3 MB",
+   "sha256": "e62721f5f73cf5d031af08af5c13611788c8c6dee14336ebba26be9e13b8df92"
+  },
+  {
+   "file": "LXGWWenKaiGB-Regular.ttf",
+   "name": "霞鹜文楷 GB",
+   "desc": "GB 字集，简体字形更正统",
+   "group": "正文",
+   "size": 3526440,
+   "sizeText": "3.4 MB",
+   "sha256": "a5adb82e0089d2b221eb66cf0623ff1ac76ffb05faa1163511abef8c4414fdbf"
+  },
+  {
+   "file": "LXGWWenKaiTC-Regular.ttf",
+   "name": "霞鹜文楷 TC",
+   "desc": "繁体字集，港台字形",
+   "group": "正文",
+   "size": 4044524,
+   "sizeText": "3.9 MB",
+   "sha256": "e7c14ef8b73c1ca9d2c6fe830c2ef1a8ec3e003f627fec172ac905f47fe797de"
+  },
+  {
+   "file": "LXGWWenKaiMono-Regular.ttf",
+   "name": "霞鹜文楷等宽",
+   "desc": "文楷的等宽版，数字/代码对齐",
+   "group": "正文",
+   "size": 3404040,
+   "sizeText": "3.2 MB",
+   "sha256": "de3af383f6b2cdfc98dddc6dd3b0acb4f6872e36a315122877d21e3b88dbfefd"
+  },
+  {
+   "file": "LXGWNeoXiHei.ttf",
+   "name": "霞鹜新晰黑",
+   "desc": "现代黑体，屏幕阅读锐利",
+   "group": "正文",
+   "size": 1720768,
+   "sizeText": "1.6 MB",
+   "sha256": "90eb2a40a5ab01c9b7cf8cbd2c1902cb69f4e5cb38ce03e3325be82362c8deaa"
+  },
+  {
+   "file": "LXGWNeoXiHeiPlus.ttf",
+   "name": "霞鹜新晰黑 Plus",
+   "desc": "字量更大，生僻字齐全",
+   "group": "正文",
+   "size": 1721552,
+   "sizeText": "1.6 MB",
+   "sha256": "c1d0fd4c5b60e43b169264a348f5fdf967abc92124be79225c95ed541434da43"
+  },
+  {
+   "file": "LXGWNeoZhiSong.ttf",
+   "name": "霞鹜新致宋",
+   "desc": "宋体，正文/书籍感",
+   "group": "正文",
+   "size": 2433628,
+   "sizeText": "2.3 MB",
+   "sha256": "bab076aa51355dacce0a813b666f4a94831ea3aef27ed12da7bb469e09ff9f31"
+  },
+  {
+   "file": "SmileySans-Oblique.ttf",
+   "name": "得意黑",
+   "desc": "斜切工业感，标题极醒目",
+   "group": "标题",
+   "size": 2629764,
+   "sizeText": "2.5 MB",
+   "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4"
+  },
+  {
+   "file": "ZCOOLXiaoWei-Regular.ttf",
+   "name": "站酷小薇体",
+   "desc": "细衬线，文艺清瘦",
+   "group": "标题",
+   "size": 3844768,
+   "sizeText": "3.7 MB",
+   "sha256": "3b1a87be52e181a975f4ec5aef4abbd5f38889ba0d85210db44a62dfbc7c7ada"
+  },
+  {
+   "file": "ZCOOLQingKeHuangYou-Regular.ttf",
+   "name": "站酷庆科黄油体",
+   "desc": "黄油块感，超粗标题",
+   "group": "标题",
+   "size": 3883780,
+   "sizeText": "3.7 MB",
+   "sha256": "21cd939ad3cd594e4c4d61bb5c4790b57000c90cb6c1f7d75d9babeb0c6da680"
+  },
+  {
+   "file": "ZCOOLKuaiLe-Regular.ttf",
+   "name": "站酷快乐体",
+   "desc": "圆润活泼，标题/数字都很跳",
+   "group": "标题",
+   "size": 1514968,
+   "sizeText": "1.4 MB",
+   "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d"
+  },
+  {
+   "file": "LXGWHeartSerifCL.ttf",
+   "name": "霞鹜心宋",
+   "desc": "宋体带手写味，标题好看",
+   "group": "标题",
+   "size": 3571880,
+   "sizeText": "3.4 MB",
+   "sha256": "5260a66374644ad87b7254ceab70d8b816147899bc4a78b39789a7882fd83785"
+  },
+  {
+   "file": "ZhiMangXing-Regular.ttf",
+   "name": "志莽行书",
+   "desc": "行书，飘逸",
+   "group": "书法",
+   "size": 4063532,
+   "sizeText": "3.9 MB",
+   "sha256": "644e0cae9b40f0b10ab729a01bd32032e3973bac22be3dccae01bf6ae7fde969"
+  },
+  {
+   "file": "LiuJianMaoCao-Regular.ttf",
+   "name": "柳建毛草",
+   "desc": "狂草，认字全靠缘分",
+   "group": "书法",
+   "size": 4861444,
+   "sizeText": "4.6 MB",
+   "sha256": "af85124fb96c13e2b9d4c1415a7dcde4b296e0f1b6e59e94e219b15dc3e36ad9"
+  },
+  {
+   "file": "Iansui-Regular.ttf",
+   "name": "芫荽",
+   "desc": "手写楷体，台味十足",
+   "group": "书法",
+   "size": 3325324,
+   "sizeText": "3.2 MB",
+   "sha256": "2cae8259c2ad7e8a7f83f782c9afeb9dbe274c26b1be46a8d296a731db259419"
+  },
+  {
+   "file": "MaShanZheng-Regular.ttf",
+   "name": "马善政毛笔楷",
+   "desc": "毛笔楷，正经里带手写味",
+   "group": "书法",
+   "size": 5782356,
+   "sizeText": "5.5 MB",
+   "sha256": "87f6c5c25f5d12bf0b8eceee635ff68217e63b1427290fc54f288e2c785ed685"
+  },
+  {
+   "file": "LongCang-Regular.ttf",
+   "name": "龙藏体",
+   "desc": "细笔行草，写意",
+   "group": "书法",
+   "size": 5071716,
+   "sizeText": "4.8 MB",
+   "sha256": "37be497a112f26a271080d25cd1120664e409ccdb2ffeac3ec27b7f408236ca8"
+  },
+  {
+   "file": "KleeOne-Regular.ttf",
+   "name": "Klee One",
+   "desc": "铅笔手写，教科书感",
+   "group": "日系",
+   "size": 3136428,
+   "sizeText": "3.0 MB",
+   "sha256": "f94116832140d28e4e5254a261bec4ebe6df340eaba99b9775367331c1bb54d9"
+  },
+  {
+   "file": "KaiseiTokumin-Regular.ttf",
+   "name": "偕成德文",
+   "desc": "明朝体，印刷感",
+   "group": "日系",
+   "size": 1920972,
+   "sizeText": "1.8 MB",
+   "sha256": "919958bcd9d321c2b80da3810e3c0e3fddeb06154530ada4bae836abae5daad9"
+  },
+  {
+   "file": "KaiseiHarunoUmi-Regular.ttf",
+   "name": "偕成春之海",
+   "desc": "明朝体，柔和",
+   "group": "日系",
+   "size": 1921028,
+   "sizeText": "1.8 MB",
+   "sha256": "c05ab3bdf21c1bfeff2eb192ecf424e9e4098d63c54f09a02df9459e62fc423d"
+  },
+  {
+   "file": "KaiseiDecol-Regular.ttf",
+   "name": "偕成装饰",
+   "desc": "明朝体带装饰角",
+   "group": "日系",
+   "size": 1921072,
+   "sizeText": "1.8 MB",
+   "sha256": "218f0d715277286e55e9a6d56d4ea830e670d19833609ac67c7d21d37fe0304b"
+  },
+  {
+   "file": "ZenOldMincho-Regular.ttf",
+   "name": "全角老明朝",
+   "desc": "日系明朝体，古籍味",
+   "group": "日系",
+   "size": 2281880,
+   "sizeText": "2.2 MB",
+   "sha256": "079eb3fe6819e39530ce69adfdf3e0628822eef63e6dc029adf7640457edb08f"
+  },
+  {
+   "file": "ZenKakuGothicNew-Regular.ttf",
+   "name": "全角黑体",
+   "desc": "日系标准黑体",
+   "group": "日系",
+   "size": 2360248,
+   "sizeText": "2.3 MB",
+   "sha256": "b840cd07a67d89cacca44249ae49aa99ee7640eb5ce623be8d8983d6aabac801"
+  },
+  {
+   "file": "HachiMaruPop-Regular.ttf",
+   "name": "八丸POP",
+   "desc": "圆胖 POP 体",
+   "group": "日系",
+   "size": 1873140,
+   "sizeText": "1.8 MB",
+   "sha256": "537a6d9e9bfacc00f90b724017c0a5bc8d2892116154f87d8e6fe70acb8d0e33"
+  },
+  {
+   "file": "YuseiMagic-Regular.ttf",
+   "name": "夜空魔法",
+   "desc": "马克笔手写",
+   "group": "日系",
+   "size": 3134968,
+   "sizeText": "3.0 MB",
+   "sha256": "82098615f39ed9da6a8ccc674b9006e49c70dd5b775a7a1697f6bedd22ce25a2"
+  },
+  {
+   "file": "KiwiMaru-Regular.ttf",
+   "name": "奇异果丸",
+   "desc": "圆体带衬线细节",
+   "group": "日系",
+   "size": 2152160,
+   "sizeText": "2.1 MB",
+   "sha256": "b25418d9a4250792118632d8a51a7e2d60a0260a06b3aa488208b57a256eef67"
+  },
+  {
+   "file": "DelaGothicOne-Regular.ttf",
+   "name": "德拉黑体",
+   "desc": "超粗标题，冲击力强",
+   "group": "日系",
+   "size": 2508848,
+   "sizeText": "2.4 MB",
+   "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2"
+  },
+  {
+   "file": "ZenMaruGothic-Regular.ttf",
+   "name": "思源圆体",
+   "desc": "日系圆黑，柔和",
+   "group": "日系",
+   "size": 3832756,
+   "sizeText": "3.7 MB",
+   "sha256": "a0c0b53543e0993ae2225e629c833f3d51495ad31720694ff112ce4ce11111ef"
+  },
+  {
+   "file": "YujiSyuku-Regular.ttf",
+   "name": "悠司肃",
+   "desc": "毛笔楷，端正",
+   "group": "日系",
+   "size": 3748480,
+   "sizeText": "3.6 MB",
+   "sha256": "f7a5422448208b8be4481f0c4fce1259bb1dbfcb3b4eb219c2d15c4951a503e3"
+  },
+  {
+   "file": "RocknRollOne-Regular.ttf",
+   "name": "摇滚体",
+   "desc": "手绘摇滚，粗犷",
+   "group": "日系",
+   "size": 2682824,
+   "sizeText": "2.6 MB",
+   "sha256": "dc0f5ff975851827f63f2c6bfed128ffbca14b6399a10fb5e1711215c0108526"
+  },
+  {
+   "file": "RampartOne-Regular.ttf",
+   "name": "棱堡体",
+   "desc": "立体描边，海报感",
+   "group": "日系",
+   "size": 3722352,
+   "sizeText": "3.5 MB",
+   "sha256": "a4c60ee835175fa147eb483fac0dd8ff9007c37884ef77af86b0a868fa554d49"
+  },
+  {
+   "file": "Stick-Regular.ttf",
+   "name": "火柴体",
+   "desc": "直线笔画，极简",
+   "group": "日系",
+   "size": 2215036,
+   "sizeText": "2.1 MB",
+   "sha256": "0e582d72b5125c7847d1c46b658333194f7a3f70bfa210d2f8cae1a596a17857"
+  },
+  {
+   "file": "DotGothic16-Regular.ttf",
+   "name": "点阵黑体",
+   "desc": "16px 点阵，像素风",
+   "group": "日系",
+   "size": 2069236,
+   "sizeText": "2.0 MB",
+   "sha256": "3ad9af88726d42b40f7f365f0dcac785af73cf20ea6f1d5b44e57cc21150b8f1"
+  }
+ ]
 }
