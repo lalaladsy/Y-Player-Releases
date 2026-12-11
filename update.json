@@ -31,8 +31,9 @@
   "beta": {
     "version": "1.0.232-beta",
     "versionCode": 709,
-    "apkUrl": "",
-    "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.232/Y-PLAYER-1.0.232-beta.apk",
+    "sha256": "72e74bbffd4a6e17a1563331ce66b48ff50add691005bc0f240c1b8ace9b21df",
+    "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
   "updated": "2026-12-11"
 }
