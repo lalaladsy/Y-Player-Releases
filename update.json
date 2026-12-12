@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.236",
-    "versionCode": 713,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.236/Y-PLAYER-1.0.236.apk",
-    "sha256": "dde4667c4ac26c4fa28541a2dc7cff9eb41e74302090c180cc0502110eadc610",
-    "notes": "## 1.0.236\n\n### 修复\n\n- 后台播放碰到高分辨率片源时反复换片，一条都播不成\n- 换片后不会重置重试状态，新片源仍从上次失败的备用地址开始",
+    "version": "1.0.238",
+    "versionCode": 715,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.238/Y-PLAYER-1.0.238.apk",
+    "sha256": "6e915072cd36abf539fb3c6ca29faefedc763a09c31a59e25576a40b7ce81b03",
+    "notes": "## 1.0.238\n\n### 修复\n\n- 点暂停后后台仍在继续播放，状态显示与实际不符\n- 播放播满四分钟就被判「未推进」而换片",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.236",
-        "versionCode": 713,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.236/Y-PLAYER-1.0.236.apk",
-        "sha256": "dde4667c4ac26c4fa28541a2dc7cff9eb41e74302090c180cc0502110eadc610",
-        "notes": "## 1.0.236\n\n### 修复\n\n- 后台播放碰到高分辨率片源时反复换片，一条都播不成\n- 换片后不会重置重试状态，新片源仍从上次失败的备用地址开始"
+        "version": "1.0.238",
+        "versionCode": 715,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.238/Y-PLAYER-1.0.238.apk",
+        "sha256": "6e915072cd36abf539fb3c6ca29faefedc763a09c31a59e25576a40b7ce81b03",
+        "notes": "## 1.0.238\n\n### 修复\n\n- 点暂停后后台仍在继续播放，状态显示与实际不符\n- 播放播满四分钟就被判「未推进」而换片"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.236",
-        "versionCode": 713,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.236/Y-PLAYER-1.0.236-coexist.apk",
-        "sha256": "8a5e5baaa1ceaa6733398814862c3da6b4c363dd6fd0c5aa71e23df1a109c756",
-        "notes": "## 1.0.236\n\n### 修复\n\n- 后台播放碰到高分辨率片源时反复换片，一条都播不成\n- 换片后不会重置重试状态，新片源仍从上次失败的备用地址开始\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
+        "version": "1.0.238",
+        "versionCode": 715,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.238/Y-PLAYER-1.0.238-coexist.apk",
+        "sha256": "37199c475a8e3f92b418ffbc90f0977f381fc88754ae700107b35bf48c4b5eb8",
+        "notes": "## 1.0.238\n\n### 修复\n\n- 点暂停后后台仍在继续播放，状态显示与实际不符\n- 播放播满四分钟就被判「未推进」而换片\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.236-beta",
-    "versionCode": 713,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.236/Y-PLAYER-1.0.236-beta.apk",
-    "sha256": "ac611b9392fa2feaf7b07512b2451ed892fba3b88568350f3d25d9f9429d5b25",
+    "version": "1.0.238-beta",
+    "versionCode": 715,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.238/Y-PLAYER-1.0.238-beta.apk",
+    "sha256": "a5a3272b8c2e10be3b1d7c7490a36791159d17e1e821481acce3086a53294e80",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
   "updated": "2026-12-12"
