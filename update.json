@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.238",
-    "versionCode": 715,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.238/Y-PLAYER-1.0.238.apk",
-    "sha256": "6e915072cd36abf539fb3c6ca29faefedc763a09c31a59e25576a40b7ce81b03",
-    "notes": "## 1.0.238\n\n### 修复\n\n- 点暂停后后台仍在继续播放，状态显示与实际不符\n- 播放播满四分钟就被判「未推进」而换片",
+    "version": "1.0.239",
+    "versionCode": 716,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.239/Y-PLAYER-1.0.239.apk",
+    "sha256": "80d873c335eca15131f05204b0aec6eff1dae1e2be0433c9249a49e0e8c84738",
+    "notes": "## 1.0.239\n\n### 修复\n\n- 点「立即运行」开始新一轮后，旧的计划时间没清掉，导致中途被打断就再也不自动续跑\n- 同一问题在自动到期开新周期时也存在",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.238",
-        "versionCode": 715,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.238/Y-PLAYER-1.0.238.apk",
-        "sha256": "6e915072cd36abf539fb3c6ca29faefedc763a09c31a59e25576a40b7ce81b03",
-        "notes": "## 1.0.238\n\n### 修复\n\n- 点暂停后后台仍在继续播放，状态显示与实际不符\n- 播放播满四分钟就被判「未推进」而换片"
+        "version": "1.0.239",
+        "versionCode": 716,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.239/Y-PLAYER-1.0.239.apk",
+        "sha256": "80d873c335eca15131f05204b0aec6eff1dae1e2be0433c9249a49e0e8c84738",
+        "notes": "## 1.0.239\n\n### 修复\n\n- 点「立即运行」开始新一轮后，旧的计划时间没清掉，导致中途被打断就再也不自动续跑\n- 同一问题在自动到期开新周期时也存在"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.238",
-        "versionCode": 715,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.238/Y-PLAYER-1.0.238-coexist.apk",
-        "sha256": "37199c475a8e3f92b418ffbc90f0977f381fc88754ae700107b35bf48c4b5eb8",
-        "notes": "## 1.0.238\n\n### 修复\n\n- 点暂停后后台仍在继续播放，状态显示与实际不符\n- 播放播满四分钟就被判「未推进」而换片\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
+        "version": "1.0.239",
+        "versionCode": 716,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.239/Y-PLAYER-1.0.239-coexist.apk",
+        "sha256": "2af245406aa64d44e837def596397f56ecb16db262c9cc667c8b1aa4ffa79595",
+        "notes": "## 1.0.239\n\n### 修复\n\n- 点「立即运行」开始新一轮后，旧的计划时间没清掉，导致中途被打断就再也不自动续跑\n- 同一问题在自动到期开新周期时也存在\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.238-beta",
-    "versionCode": 715,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.238/Y-PLAYER-1.0.238-beta.apk",
-    "sha256": "a5a3272b8c2e10be3b1d7c7490a36791159d17e1e821481acce3086a53294e80",
+    "version": "1.0.239-beta",
+    "versionCode": 716,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.239/Y-PLAYER-1.0.239-beta.apk",
+    "sha256": "6203848192e54821a426fc1f1474370fde4b6f6a8e3ac148a678ab79ad0f8176",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
   "updated": "2026-12-12"
