@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.249",
-    "versionCode": 726,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.249/Y-PLAYER-1.0.249.apk",
-    "sha256": "3fbd629c4f3b14c68a004dd1fa2eb621906e2e49afe4a63787ff33712e1bf00b",
-    "notes": "## 1.0.249\n\n### 修复\n\n- 片源播到九十秒左右就被判成「播完」，直接换下一集\n- 播放器拿不到片长时，判断依据退回到解析阶段已知的真实时长\n- 修掉「靠音频播起来却被记成视频优先」，避免每次都先白撞一次解码失败",
+    "version": "1.0.251",
+    "versionCode": 728,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.251/Y-PLAYER-1.0.251.apk",
+    "sha256": "23052ec0e83aa33acb28805230dcd53957660198c2c48c8222a9c1e2076f945e",
+    "notes": "## 1.0.251\n\n### 修复\n\n- 一集播完不接下一集，反而跳到完全不相关的另一部\n- 连续播放优先走同剧下一集，不再产生一堆零散的观看记录",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.249",
-        "versionCode": 726,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.249/Y-PLAYER-1.0.249.apk",
-        "sha256": "3fbd629c4f3b14c68a004dd1fa2eb621906e2e49afe4a63787ff33712e1bf00b",
-        "notes": "## 1.0.249\n\n### 修复\n\n- 片源播到九十秒左右就被判成「播完」，直接换下一集\n- 播放器拿不到片长时，判断依据退回到解析阶段已知的真实时长\n- 修掉「靠音频播起来却被记成视频优先」，避免每次都先白撞一次解码失败"
+        "version": "1.0.251",
+        "versionCode": 728,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.251/Y-PLAYER-1.0.251.apk",
+        "sha256": "23052ec0e83aa33acb28805230dcd53957660198c2c48c8222a9c1e2076f945e",
+        "notes": "## 1.0.251\n\n### 修复\n\n- 一集播完不接下一集，反而跳到完全不相关的另一部\n- 连续播放优先走同剧下一集，不再产生一堆零散的观看记录"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.249",
-        "versionCode": 726,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.249/Y-PLAYER-1.0.249-coexist.apk",
-        "sha256": "4ed2f5a4817d1f5d676085d596f0b2f498123ad858f12dd38a66541e27cbf59f",
-        "notes": "## 1.0.249\n\n### 修复\n\n- 片源播到九十秒左右就被判成「播完」，直接换下一集\n- 播放器拿不到片长时，判断依据退回到解析阶段已知的真实时长\n- 修掉「靠音频播起来却被记成视频优先」，避免每次都先白撞一次解码失败\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
+        "version": "1.0.251",
+        "versionCode": 728,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.251/Y-PLAYER-1.0.251-coexist.apk",
+        "sha256": "c0a5e34cd7771fb195f7cc0700cf5886252ce6d3734767cc32c4447e715fd8c2",
+        "notes": "## 1.0.251\n\n### 修复\n\n- 一集播完不接下一集，反而跳到完全不相关的另一部\n- 连续播放优先走同剧下一集，不再产生一堆零散的观看记录\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.249-beta",
-    "versionCode": 726,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.249/Y-PLAYER-1.0.249-beta.apk",
-    "sha256": "03e42e058570be4870560e1d43dd4ee90fdff1807067ac23cf133e204037efbe",
+    "version": "1.0.251-beta",
+    "versionCode": 728,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.251/Y-PLAYER-1.0.251-beta.apk",
+    "sha256": "253b515e33a25e39d58b46503fca8ac18d2f3c7d46211574780286e049821a45",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
   "updated": "2026-12-12"
