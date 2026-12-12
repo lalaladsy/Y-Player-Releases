@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.241",
-    "versionCode": 718,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.241/Y-PLAYER-1.0.241.apk",
-    "sha256": "e7f942d34c3f8e79ca378eef5c3b5a048051bbc994dd3a319145ea2b0816af61",
-    "notes": "## 1.0.241\n\n### 优化\n\n- 「前台播放 UA」「上报机型」移到服务器卡片的快捷菜单，点「⋯」就能改，不用进编辑页\n- 选完立刻生效，不再需要点保存",
+    "version": "1.0.244",
+    "versionCode": 721,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.244/Y-PLAYER-1.0.244.apk",
+    "sha256": "d765158dad0b56e665a43eb5b7b4c8cf84a30e19ba807893b0ce75ac3406f9dc",
+    "notes": "## 1.0.244\n\n### 修复\n\n- 服务器单独设置的前台播放 UA 和上报机型不生效，实际仍在用全局设置",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.241",
-        "versionCode": 718,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.241/Y-PLAYER-1.0.241.apk",
-        "sha256": "e7f942d34c3f8e79ca378eef5c3b5a048051bbc994dd3a319145ea2b0816af61",
-        "notes": "## 1.0.241\n\n### 优化\n\n- 「前台播放 UA」「上报机型」移到服务器卡片的快捷菜单，点「⋯」就能改，不用进编辑页\n- 选完立刻生效，不再需要点保存"
+        "version": "1.0.244",
+        "versionCode": 721,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.244/Y-PLAYER-1.0.244.apk",
+        "sha256": "d765158dad0b56e665a43eb5b7b4c8cf84a30e19ba807893b0ce75ac3406f9dc",
+        "notes": "## 1.0.244\n\n### 修复\n\n- 服务器单独设置的前台播放 UA 和上报机型不生效，实际仍在用全局设置"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.241",
-        "versionCode": 718,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.241/Y-PLAYER-1.0.241-coexist.apk",
-        "sha256": "3b3899a2d1ca83f4d5bf4796ceeb3cc6b48d2af3f5a3bb28730fc512bc9a848a",
-        "notes": "## 1.0.241\n\n### 优化\n\n- 「前台播放 UA」「上报机型」移到服务器卡片的快捷菜单，点「⋯」就能改，不用进编辑页\n- 选完立刻生效，不再需要点保存\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
+        "version": "1.0.244",
+        "versionCode": 721,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.244/Y-PLAYER-1.0.244-coexist.apk",
+        "sha256": "673c78975afdefb9dc4a9c2ca1d5a880153da159deb3f907ff095a581eb46545",
+        "notes": "## 1.0.244\n\n### 修复\n\n- 服务器单独设置的前台播放 UA 和上报机型不生效，实际仍在用全局设置\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.241-beta",
-    "versionCode": 718,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.241/Y-PLAYER-1.0.241-beta.apk",
-    "sha256": "81e8c8c7a693096cd2561238576578885d93dbced4e288875c64c003978eca34",
+    "version": "1.0.244-beta",
+    "versionCode": 721,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.244/Y-PLAYER-1.0.244-beta.apk",
+    "sha256": "a0c3b7c8fcb43c28b604ab4e6a5ebc40c7b37607dc4180209a418e1102686c66",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
   "updated": "2026-12-12"
