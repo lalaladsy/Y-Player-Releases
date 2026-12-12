@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.244",
-    "versionCode": 721,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.244/Y-PLAYER-1.0.244.apk",
-    "sha256": "d765158dad0b56e665a43eb5b7b4c8cf84a30e19ba807893b0ce75ac3406f9dc",
-    "notes": "## 1.0.244\n\n### 修复\n\n- 服务器单独设置的前台播放 UA 和上报机型不生效，实际仍在用全局设置",
+    "version": "1.0.249",
+    "versionCode": 726,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.249/Y-PLAYER-1.0.249.apk",
+    "sha256": "3fbd629c4f3b14c68a004dd1fa2eb621906e2e49afe4a63787ff33712e1bf00b",
+    "notes": "## 1.0.249\n\n### 修复\n\n- 片源播到九十秒左右就被判成「播完」，直接换下一集\n- 播放器拿不到片长时，判断依据退回到解析阶段已知的真实时长\n- 修掉「靠音频播起来却被记成视频优先」，避免每次都先白撞一次解码失败",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.244",
-        "versionCode": 721,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.244/Y-PLAYER-1.0.244.apk",
-        "sha256": "d765158dad0b56e665a43eb5b7b4c8cf84a30e19ba807893b0ce75ac3406f9dc",
-        "notes": "## 1.0.244\n\n### 修复\n\n- 服务器单独设置的前台播放 UA 和上报机型不生效，实际仍在用全局设置"
+        "version": "1.0.249",
+        "versionCode": 726,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.249/Y-PLAYER-1.0.249.apk",
+        "sha256": "3fbd629c4f3b14c68a004dd1fa2eb621906e2e49afe4a63787ff33712e1bf00b",
+        "notes": "## 1.0.249\n\n### 修复\n\n- 片源播到九十秒左右就被判成「播完」，直接换下一集\n- 播放器拿不到片长时，判断依据退回到解析阶段已知的真实时长\n- 修掉「靠音频播起来却被记成视频优先」，避免每次都先白撞一次解码失败"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.244",
-        "versionCode": 721,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.244/Y-PLAYER-1.0.244-coexist.apk",
-        "sha256": "673c78975afdefb9dc4a9c2ca1d5a880153da159deb3f907ff095a581eb46545",
-        "notes": "## 1.0.244\n\n### 修复\n\n- 服务器单独设置的前台播放 UA 和上报机型不生效，实际仍在用全局设置\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
+        "version": "1.0.249",
+        "versionCode": 726,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.249/Y-PLAYER-1.0.249-coexist.apk",
+        "sha256": "4ed2f5a4817d1f5d676085d596f0b2f498123ad858f12dd38a66541e27cbf59f",
+        "notes": "## 1.0.249\n\n### 修复\n\n- 片源播到九十秒左右就被判成「播完」，直接换下一集\n- 播放器拿不到片长时，判断依据退回到解析阶段已知的真实时长\n- 修掉「靠音频播起来却被记成视频优先」，避免每次都先白撞一次解码失败\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.244-beta",
-    "versionCode": 721,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.244/Y-PLAYER-1.0.244-beta.apk",
-    "sha256": "a0c3b7c8fcb43c28b604ab4e6a5ebc40c7b37607dc4180209a418e1102686c66",
+    "version": "1.0.249-beta",
+    "versionCode": 726,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.249/Y-PLAYER-1.0.249-beta.apk",
+    "sha256": "03e42e058570be4870560e1d43dd4ee90fdff1807067ac23cf133e204037efbe",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
   "updated": "2026-12-12"
