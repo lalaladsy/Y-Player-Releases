@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.234",
-    "versionCode": 711,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.234/Y-PLAYER-1.0.234.apk",
-    "sha256": "0e886c3ba93df63da3c0dc39fe712d8fbbf6d87405cb6b80f066beefbc29acc3",
-    "notes": "## 1.0.234\n\n### 修复\n\n- 播放达标时，服务器会收到一条失败记录，导致这次观看不计入\n- 播放播满后要等三分钟才结算，期间状态显示「卡住了」\n- 后台调度在周期已完成时仍会白跑一轮，白耗时长和电量\n- 播放页退出时可能漏掉一次释放，导致后台任务静默不再启动\n\n### 优化\n\n- 诊断日志改为异步写入，不再影响播放流畅度\n- 清理两处无效代码",
+    "version": "1.0.235",
+    "versionCode": 712,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.235/Y-PLAYER-1.0.235.apk",
+    "sha256": "39cf452d721552eccbb640b382383941d49c051f3201d50620010d08d80217f9",
+    "notes": "## 1.0.235\n\n### 修复\n\n- 后台播放反复换片：本地代理回的内容类型和实际片源不符，每条都报错\n- 代理连不上时无法自动切回直连，一直在代理上重试\n- 同一条片源在一轮里被反复挑回来，来回打转\n- 备用流地址没有扩展名，播放器认不出容器格式",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.234",
-        "versionCode": 711,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.234/Y-PLAYER-1.0.234.apk",
-        "sha256": "0e886c3ba93df63da3c0dc39fe712d8fbbf6d87405cb6b80f066beefbc29acc3",
-        "notes": "## 1.0.234\n\n### 修复\n\n- 播放达标时，服务器会收到一条失败记录，导致这次观看不计入\n- 播放播满后要等三分钟才结算，期间状态显示「卡住了」\n- 后台调度在周期已完成时仍会白跑一轮，白耗时长和电量\n- 播放页退出时可能漏掉一次释放，导致后台任务静默不再启动\n\n### 优化\n\n- 诊断日志改为异步写入，不再影响播放流畅度\n- 清理两处无效代码"
+        "version": "1.0.235",
+        "versionCode": 712,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.235/Y-PLAYER-1.0.235.apk",
+        "sha256": "39cf452d721552eccbb640b382383941d49c051f3201d50620010d08d80217f9",
+        "notes": "## 1.0.235\n\n### 修复\n\n- 后台播放反复换片：本地代理回的内容类型和实际片源不符，每条都报错\n- 代理连不上时无法自动切回直连，一直在代理上重试\n- 同一条片源在一轮里被反复挑回来，来回打转\n- 备用流地址没有扩展名，播放器认不出容器格式"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.234",
-        "versionCode": 711,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.234/Y-PLAYER-1.0.234-coexist.apk",
-        "sha256": "42f3aaabe7686f6d43faa4b9cdb8f0c7ecfd74c68c952e74e91ee8a56d906806",
-        "notes": "## 1.0.234\n\n### 修复\n\n- 播放达标时，服务器会收到一条失败记录，导致这次观看不计入\n- 播放播满后要等三分钟才结算，期间状态显示「卡住了」\n- 后台调度在周期已完成时仍会白跑一轮，白耗时长和电量\n- 播放页退出时可能漏掉一次释放，导致后台任务静默不再启动\n\n### 优化\n\n- 诊断日志改为异步写入，不再影响播放流畅度\n- 清理两处无效代码\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
+        "version": "1.0.235",
+        "versionCode": 712,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.235/Y-PLAYER-1.0.235-coexist.apk",
+        "sha256": "8f805249492dd34fb0d1ef6197604d9b7722192ae2cd659a85968619cc5348cf",
+        "notes": "## 1.0.235\n\n### 修复\n\n- 后台播放反复换片：本地代理回的内容类型和实际片源不符，每条都报错\n- 代理连不上时无法自动切回直连，一直在代理上重试\n- 同一条片源在一轮里被反复挑回来，来回打转\n- 备用流地址没有扩展名，播放器认不出容器格式\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.234-beta",
-    "versionCode": 711,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.234/Y-PLAYER-1.0.234-beta.apk",
-    "sha256": "66f10a4a77bca12d544e3aa498991e4c9247b7791d28b8a6c5ef129acec90027",
+    "version": "1.0.235-beta",
+    "versionCode": 712,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.235/Y-PLAYER-1.0.235-beta.apk",
+    "sha256": "f2130bce38dbe31587d5ccb00ef46881b61ce70c7c248ef41f144e6fca623d52",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
   "updated": "2026-12-12"
