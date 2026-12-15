@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.255",
-    "versionCode": 732,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.255/Y-PLAYER-1.0.255.apk",
-    "sha256": "f7e38cf62bd13a722ae9489706133b37672519d7ca5bf23f3f10156cd8278f8f",
-    "notes": "## 1.0.255\n\n- 设置里新增 Streama、Wakk Player 的 UA 预设",
+    "version": "1.0.256",
+    "versionCode": 733,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.256/Y-PLAYER-1.0.256.apk",
+    "sha256": "ac3640220fb41c7363816b185ab84f86489821120dc22d9683733691d1c7bc1b",
+    "notes": "## 1.0.256\n\n- 设置里新增 Yamby 2.1.2.1 的 UA 预设",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.255",
-        "versionCode": 732,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.255/Y-PLAYER-1.0.255.apk",
-        "sha256": "f7e38cf62bd13a722ae9489706133b37672519d7ca5bf23f3f10156cd8278f8f",
-        "notes": "## 1.0.255\n\n- 设置里新增 Streama、Wakk Player 的 UA 预设"
+        "version": "1.0.256",
+        "versionCode": 733,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.256/Y-PLAYER-1.0.256.apk",
+        "sha256": "ac3640220fb41c7363816b185ab84f86489821120dc22d9683733691d1c7bc1b",
+        "notes": "## 1.0.256\n\n- 设置里新增 Yamby 2.1.2.1 的 UA 预设"
       },
       {
         "id": "coexist",
         "name": "共存版（独立包名）",
         "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.255",
-        "versionCode": 732,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.255/Y-PLAYER-1.0.255-coexist.apk",
-        "sha256": "21fa80a3e9cf5b7eee3b5215cac35e88a229a3412f3b427585239a02e21d5841",
-        "notes": "## 1.0.255\n\n- 设置里新增 Streama、Wakk Player 的 UA 预设\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
+        "version": "1.0.256",
+        "versionCode": 733,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.256/Y-PLAYER-1.0.256-coexist.apk",
+        "sha256": "06a96c019dc3b65494a86dee198a57a2eeca8cb39088f00f92a32072f101d000",
+        "notes": "## 1.0.256\n\n- 设置里新增 Yamby 2.1.2.1 的 UA 预设\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.255-beta",
-    "versionCode": 732,
+    "version": "1.0.256-beta",
+    "versionCode": 733,
     "apkUrl": "",
     "sha256": "",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
