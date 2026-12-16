@@ -14,9 +14,9 @@
 ```json
 {
   "stable": {
-    "version": "1.0.263",
-    "versionCode": 740,
-    "apkUrl": "…/Y-PLAYER-1.0.263.apk",
+    "version": "1.0.265",
+    "versionCode": 742,
+    "apkUrl": "…/Y-PLAYER-1.0.265.apk",
     "sha256": "…",
     "notes": "更新说明",
     "editions": [
