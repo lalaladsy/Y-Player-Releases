@@ -1,36 +1,26 @@
 {
   "stable": {
-    "version": "1.0.261",
-    "versionCode": 738,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.261/Y-PLAYER-1.0.261.apk",
-    "sha256": "0ecf2e4b92916e27ed60c55b818ab186cb421b5f2a20f1f6edb3b7b804b1fc2e",
-    "notes": "## 1.0.261\n\n- 正式版启用独立包名 com.yplayer.app（Y Player 正式版）；原包名版本改称「原包版」，功能与正式版一致\n- 优化登录状态保持：减少重复登录提醒，刷新更稳定",
+    "version": "1.0.263",
+    "versionCode": 740,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.263/Y-PLAYER-1.0.263.apk",
+    "sha256": "14b8b0735faf1b86045e9dc9a25980ae94e26fb2f6669b40d43e5aa1cc1ec88e",
+    "notes": "## 1.0.263\n\n- 备份与还原新增图标库：整个图标库（图标图片、分组、服务器绑定）与云端图标库目录一起备份\n- 更新通道按发行版分仓：正式版 / 原包版各自读取自己的更新源",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.261",
-        "versionCode": 738,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.261/Y-PLAYER-1.0.261.apk",
-        "sha256": "0ecf2e4b92916e27ed60c55b818ab186cb421b5f2a20f1f6edb3b7b804b1fc2e",
-        "notes": "## 1.0.261\n\n- 正式版启用独立包名 com.yplayer.app（Y Player 正式版）；原包名版本改称「原包版」，功能与正式版一致\n- 优化登录状态保持：减少重复登录提醒，刷新更稳定"
-      },
-      {
-        "id": "original",
-        "name": "原包版",
-        "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.261",
-        "versionCode": 738,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.261/Y-PLAYER-1.0.261-original.apk",
-        "sha256": "5c15d2b71688bc880ce3f63b507af411d64a25f320ca9af663250f5a3fd521be",
-        "notes": "## 1.0.261\n\n- 正式版启用独立包名 com.yplayer.app（Y Player 正式版）；原包名版本改称「原包版」，功能与正式版一致\n- 优化登录状态保持：减少重复登录提醒，刷新更稳定\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.263",
+        "versionCode": 740,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.263/Y-PLAYER-1.0.263.apk",
+        "sha256": "14b8b0735faf1b86045e9dc9a25980ae94e26fb2f6669b40d43e5aa1cc1ec88e",
+        "notes": "## 1.0.263\n\n- 备份与还原新增图标库：整个图标库（图标图片、分组、服务器绑定）与云端图标库目录一起备份\n- 更新通道按发行版分仓：正式版 / 原包版各自读取自己的更新源"
       }
     ]
   },
   "beta": {
-    "version": "1.0.261-beta",
-    "versionCode": 738,
+    "version": "1.0.263-beta",
+    "versionCode": 740,
     "apkUrl": "",
     "sha256": "",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
