@@ -1,26 +1,36 @@
 {
   "stable": {
-    "version": "1.0.263",
-    "versionCode": 740,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.263/Y-PLAYER-1.0.263.apk",
-    "sha256": "14b8b0735faf1b86045e9dc9a25980ae94e26fb2f6669b40d43e5aa1cc1ec88e",
-    "notes": "## 1.0.263\n\n- 后台任务：下一次执行时间改为到期当天随机时段（00:00 ～ 24:00 − 需要时长），不再逐轮向后累积\n- 登录状态保持：优化登录检查，减少重复登录提醒，刷新更稳定\n- 备份与还原新增图标库：整个图标库（图标图片、分组、服务器绑定）与云端图标库目录一并备份\n- 取消自动数据迁移，统一改走「全局备份 → 全局备份还原」",
+    "version": "1.0.265",
+    "versionCode": 742,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.265/Y-PLAYER-1.0.265.apk",
+    "sha256": "669fcbb8d5239c3980f0c7a38793b1f499f1c2fbd8196f42e0a794d932cc4a7c",
+    "notes": "## 1.0.265\n\n- 设置首页入口图标改为低饱和线稿，补全「关于」图标，卡片排版更统一\n- 首页「继续观看」支持标题两行显示，长标题不再过早截断\n- 空状态文字层级与入场动效更柔和；关闭动效时不再残留淡入\n- 保留液态玻璃材质、现有主题与全部功能",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.263",
-        "versionCode": 740,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.263/Y-PLAYER-1.0.263.apk",
-        "sha256": "14b8b0735faf1b86045e9dc9a25980ae94e26fb2f6669b40d43e5aa1cc1ec88e",
-        "notes": "## 1.0.263\n\n- 后台任务：下一次执行时间改为到期当天随机时段（00:00 ～ 24:00 − 需要时长），不再逐轮向后累积\n- 登录状态保持：优化登录检查，减少重复登录提醒，刷新更稳定\n- 备份与还原新增图标库：整个图标库（图标图片、分组、服务器绑定）与云端图标库目录一并备份\n- 取消自动数据迁移，统一改走「全局备份 → 全局备份还原」"
+        "version": "1.0.265",
+        "versionCode": 742,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.265/Y-PLAYER-1.0.265.apk",
+        "sha256": "669fcbb8d5239c3980f0c7a38793b1f499f1c2fbd8196f42e0a794d932cc4a7c",
+        "notes": "## 1.0.265\n\n- 设置首页入口图标改为低饱和线稿，补全「关于」图标，卡片排版更统一\n- 首页「继续观看」支持标题两行显示，长标题不再过早截断\n- 空状态文字层级与入场动效更柔和；关闭动效时不再残留淡入\n- 保留液态玻璃材质、现有主题与全部功能"
+      },
+      {
+        "id": "original",
+        "name": "原包版",
+        "packageName": "com.YellowGoose.BaiPiao",
+        "version": "1.0.265",
+        "versionCode": 742,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.265/Y-PLAYER-1.0.265-original.apk",
+        "sha256": "7c4588ce857eb857c368f56556d6a1775127cbec27c4fe4ce8db9a8d22e5b53e",
+        "notes": "## 1.0.265\n\n- 设置首页入口图标改为低饱和线稿，补全「关于」图标，卡片排版更统一\n- 首页「继续观看」支持标题两行显示，长标题不再过早截断\n- 空状态文字层级与入场动效更柔和；关闭动效时不再残留淡入\n- 保留液态玻璃材质、现有主题与全部功能\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.263-beta",
-    "versionCode": 740,
+    "version": "1.0.265-beta",
+    "versionCode": 742,
     "apkUrl": "",
     "sha256": "",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
