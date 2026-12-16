@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.257",
-    "versionCode": 734,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.257/Y-PLAYER-1.0.257.apk",
-    "sha256": "6e07092d22d355249a64d3ed9723ada226134a96ecf031211bc8accd9d3fc457",
-    "notes": "## 1.0.257\n\n- 优化后台任务的下一次执行时间：改为到期当天在合理时段内随机安排，不再逐轮向后累积",
+    "version": "1.0.261",
+    "versionCode": 738,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.261/Y-PLAYER-1.0.261.apk",
+    "sha256": "0ecf2e4b92916e27ed60c55b818ab186cb421b5f2a20f1f6edb3b7b804b1fc2e",
+    "notes": "## 1.0.261\n\n- 正式版启用独立包名 com.yplayer.app（Y Player 正式版）；原包名版本改称「原包版」，功能与正式版一致\n- 优化登录状态保持：减少重复登录提醒，刷新更稳定",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
-        "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.257",
-        "versionCode": 734,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.257/Y-PLAYER-1.0.257.apk",
-        "sha256": "6e07092d22d355249a64d3ed9723ada226134a96ecf031211bc8accd9d3fc457",
-        "notes": "## 1.0.257\n\n- 优化后台任务的下一次执行时间：改为到期当天在合理时段内随机安排，不再逐轮向后累积"
+        "packageName": "com.yplayer.app",
+        "version": "1.0.261",
+        "versionCode": 738,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.261/Y-PLAYER-1.0.261.apk",
+        "sha256": "0ecf2e4b92916e27ed60c55b818ab186cb421b5f2a20f1f6edb3b7b804b1fc2e",
+        "notes": "## 1.0.261\n\n- 正式版启用独立包名 com.yplayer.app（Y Player 正式版）；原包名版本改称「原包版」，功能与正式版一致\n- 优化登录状态保持：减少重复登录提醒，刷新更稳定"
       },
       {
-        "id": "coexist",
-        "name": "共存版（独立包名）",
-        "packageName": "com.YellowGoose.YPlayer",
-        "version": "1.0.257",
-        "versionCode": 734,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.257/Y-PLAYER-1.0.257-coexist.apk",
-        "sha256": "999085cb71881e95f0afa3a929911d14f62b09f572eca63e2d755ff3fb55d186",
-        "notes": "## 1.0.257\n\n- 优化后台任务的下一次执行时间：改为到期当天在合理时段内随机安排，不再逐轮向后累积\n\n共存版说明：功能与正式版完全一致，包名 com.YellowGoose.YPlayer，可与正式版同时安装。"
+        "id": "original",
+        "name": "原包版",
+        "packageName": "com.YellowGoose.BaiPiao",
+        "version": "1.0.261",
+        "versionCode": 738,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.261/Y-PLAYER-1.0.261-original.apk",
+        "sha256": "5c15d2b71688bc880ce3f63b507af411d64a25f320ca9af663250f5a3fd521be",
+        "notes": "## 1.0.261\n\n- 正式版启用独立包名 com.yplayer.app（Y Player 正式版）；原包名版本改称「原包版」，功能与正式版一致\n- 优化登录状态保持：减少重复登录提醒，刷新更稳定\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.257-beta",
-    "versionCode": 734,
+    "version": "1.0.261-beta",
+    "versionCode": 738,
     "apkUrl": "",
     "sha256": "",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
