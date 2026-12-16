@@ -1,39 +1,39 @@
 {
   "stable": {
-    "version": "1.0.265",
-    "versionCode": 742,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.265/Y-PLAYER-1.0.265.apk",
-    "sha256": "669fcbb8d5239c3980f0c7a38793b1f499f1c2fbd8196f42e0a794d932cc4a7c",
-    "notes": "## 1.0.265\n\n- 设置首页入口图标改为低饱和线稿，补全「关于」图标，卡片排版更统一\n- 首页「继续观看」支持标题两行显示，长标题不再过早截断\n- 空状态文字层级与入场动效更柔和；关闭动效时不再残留淡入\n- 保留液态玻璃材质、现有主题与全部功能",
+    "version": "1.0.266",
+    "versionCode": 743,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.266/Y-PLAYER-1.0.266.apk",
+    "sha256": "73ba522b6f24a7a311bb240352c23f84942c89c10f151f18ba3046bd138ba77f",
+    "notes": "## 1.0.266\n\n- 设置二级页标题加入低饱和线稿图标，与设置首页视觉统一\n- 外观、播放与网络、自动保号、数据与同步、关于等分组的选项行补齐同风格图标\n- 开关行按网络、字幕、弹幕、画质、音频等内容匹配图标\n- 分区小标题增加主题色细标记，卡片间距与文字层级更协调\n- 保留液态玻璃材质、原有点击路径、开关、滑杆与全部功能",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.265",
-        "versionCode": 742,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.265/Y-PLAYER-1.0.265.apk",
-        "sha256": "669fcbb8d5239c3980f0c7a38793b1f499f1c2fbd8196f42e0a794d932cc4a7c",
-        "notes": "## 1.0.265\n\n- 设置首页入口图标改为低饱和线稿，补全「关于」图标，卡片排版更统一\n- 首页「继续观看」支持标题两行显示，长标题不再过早截断\n- 空状态文字层级与入场动效更柔和；关闭动效时不再残留淡入\n- 保留液态玻璃材质、现有主题与全部功能"
+        "version": "1.0.266",
+        "versionCode": 743,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.266/Y-PLAYER-1.0.266.apk",
+        "sha256": "73ba522b6f24a7a311bb240352c23f84942c89c10f151f18ba3046bd138ba77f",
+        "notes": "## 1.0.266\n\n- 设置二级页标题加入低饱和线稿图标，与设置首页视觉统一\n- 外观、播放与网络、自动保号、数据与同步、关于等分组的选项行补齐同风格图标\n- 开关行按网络、字幕、弹幕、画质、音频等内容匹配图标\n- 分区小标题增加主题色细标记，卡片间距与文字层级更协调\n- 保留液态玻璃材质、原有点击路径、开关、滑杆与全部功能"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.265",
-        "versionCode": 742,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.265/Y-PLAYER-1.0.265-original.apk",
-        "sha256": "7c4588ce857eb857c368f56556d6a1775127cbec27c4fe4ce8db9a8d22e5b53e",
-        "notes": "## 1.0.265\n\n- 设置首页入口图标改为低饱和线稿，补全「关于」图标，卡片排版更统一\n- 首页「继续观看」支持标题两行显示，长标题不再过早截断\n- 空状态文字层级与入场动效更柔和；关闭动效时不再残留淡入\n- 保留液态玻璃材质、现有主题与全部功能\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.266",
+        "versionCode": 743,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.266/Y-PLAYER-1.0.266-original.apk",
+        "sha256": "e1fde3056933f2786c1cf466ba664c584d5ac2ea1f88269ecfdc7ffc31127a7b",
+        "notes": "## 1.0.266\n\n- 设置二级页标题加入低饱和线稿图标，与设置首页视觉统一\n- 外观、播放与网络、自动保号、数据与同步、关于等分组的选项行补齐同风格图标\n- 开关行按网络、字幕、弹幕、画质、音频等内容匹配图标\n- 分区小标题增加主题色细标记，卡片间距与文字层级更协调\n- 保留液态玻璃材质、原有点击路径、开关、滑杆与全部功能\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.265-beta",
-    "versionCode": 742,
+    "version": "1.0.266-beta",
+    "versionCode": 743,
     "apkUrl": "",
     "sha256": "",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
