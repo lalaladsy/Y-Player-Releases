@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.270",
-    "versionCode": 747,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.270/Y-PLAYER-1.0.270.apk",
-    "sha256": "69fff8576cb499bd9dc45f9320d8a1eb142ffaf17bc4020a49ae82f5dc3a075a",
-    "notes": "## 1.0.270\n\n- 进度条样式新增 9 种：星空银河、樱花、像素、霓虹，以及国漫主题的剑气（韩立）、异火（萧炎）、筋斗云（悟空）、葫芦（葫芦娃）、沧元霞光（孟川）\n- 国漫角色贴纸为 3 秒循环动画\n- 沧元霞光：宣纸底＋水墨笔触＋流动的七彩霞光\n- 修复：从设置二级页切到别的页面再回设置，仍停在二级页的问题",
+    "version": "1.0.273",
+    "versionCode": 750,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.273/Y-PLAYER-1.0.273.apk",
+    "sha256": "d13560cf5dbb38b79fa498c85d3db63f5521541de35dec719943a3f320222a89",
+    "notes": "## 1.0.273\n\n- 仙侠「剑气」进度条重做为「青竹剑气」：整条是一根青竹，竹节＋竹叶\n- 沧元霞光进度条重做：八幅水墨山水拼成的水墨长卷，透空浮在进度条上，走到哪儿亮到哪儿，已缓存段淡灰\n- 异火进度条重做：火焰祥云纹，火在流动\n- 筋斗云进度条重做：道教八卦卦象\n- 葫芦进度条重做：写实葫芦藤，随进度长出小葫芦\n- 孟川贴纸重做：白发金甲 Q 版，动画带周身气焰与电弧",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.270",
-        "versionCode": 747,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.270/Y-PLAYER-1.0.270.apk",
-        "sha256": "69fff8576cb499bd9dc45f9320d8a1eb142ffaf17bc4020a49ae82f5dc3a075a",
-        "notes": "## 1.0.270\n\n- 进度条样式新增 9 种：星空银河、樱花、像素、霓虹，以及国漫主题的剑气（韩立）、异火（萧炎）、筋斗云（悟空）、葫芦（葫芦娃）、沧元霞光（孟川）\n- 国漫角色贴纸为 3 秒循环动画\n- 沧元霞光：宣纸底＋水墨笔触＋流动的七彩霞光\n- 修复：从设置二级页切到别的页面再回设置，仍停在二级页的问题"
+        "version": "1.0.273",
+        "versionCode": 750,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.273/Y-PLAYER-1.0.273.apk",
+        "sha256": "d13560cf5dbb38b79fa498c85d3db63f5521541de35dec719943a3f320222a89",
+        "notes": "## 1.0.273\n\n- 仙侠「剑气」进度条重做为「青竹剑气」：整条是一根青竹，竹节＋竹叶\n- 沧元霞光进度条重做：八幅水墨山水拼成的水墨长卷，透空浮在进度条上，走到哪儿亮到哪儿，已缓存段淡灰\n- 异火进度条重做：火焰祥云纹，火在流动\n- 筋斗云进度条重做：道教八卦卦象\n- 葫芦进度条重做：写实葫芦藤，随进度长出小葫芦\n- 孟川贴纸重做：白发金甲 Q 版，动画带周身气焰与电弧"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.270",
-        "versionCode": 747,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Original-Releases/releases/download/v1.0.270/Y-PLAYER-1.0.270-original.apk",
-        "sha256": "23eb7105214905a61010b1421bc2f3740f52c725bf9c57608d3af6683242e78e",
-        "notes": "## 1.0.270\n\n- 进度条样式新增 9 种：星空银河、樱花、像素、霓虹，以及国漫主题的剑气（韩立）、异火（萧炎）、筋斗云（悟空）、葫芦（葫芦娃）、沧元霞光（孟川）\n- 国漫角色贴纸为 3 秒循环动画\n- 沧元霞光：宣纸底＋水墨笔触＋流动的七彩霞光\n- 修复：从设置二级页切到别的页面再回设置，仍停在二级页的问题\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.273",
+        "versionCode": 750,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Original-Releases/releases/download/v1.0.273/Y-PLAYER-1.0.273-original.apk",
+        "sha256": "ceb3b7bcb6c483a2799e9958d1005c2126b0850752b9e399836c8be96148cedd",
+        "notes": "## 1.0.273\n\n- 仙侠「剑气」进度条重做为「青竹剑气」：整条是一根青竹，竹节＋竹叶\n- 沧元霞光进度条重做：八幅水墨山水拼成的水墨长卷，透空浮在进度条上，走到哪儿亮到哪儿，已缓存段淡灰\n- 异火进度条重做：火焰祥云纹，火在流动\n- 筋斗云进度条重做：道教八卦卦象\n- 葫芦进度条重做：写实葫芦藤，随进度长出小葫芦\n- 孟川贴纸重做：白发金甲 Q 版，动画带周身气焰与电弧\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.270-beta",
-    "versionCode": 747,
+    "version": "1.0.273-beta",
+    "versionCode": 750,
     "apkUrl": "",
     "sha256": "",
     "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
