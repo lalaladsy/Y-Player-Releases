@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "packs": [
+    {
+      "style": "sword",
+      "name": "青竹剑气",
+      "desc": "青竹进度条 + 韩立",
+      "files": [
+        {
+          "path": "sword.gif",
+          "size": 778723,
+          "sha256": "fc4503873db81bb3f4159bc8730e2d5a8f749b660df9d7e27f1654b8ddbaf19d"
+        }
+      ]
+    },
+    {
+      "style": "flame",
+      "name": "异火",
+      "desc": "火焰祥云纹 + 萧炎",
+      "files": [
+        {
+          "path": "flame.gif",
+          "size": 783779,
+          "sha256": "1207369cdbd6ed5bff7df8dad92f5f0a7fe532193a6145bd286ba6408673ad5c"
+        },
+        {
+          "path": "flame-tex.webp",
+          "size": 228310,
+          "sha256": "16fbcb2bafeea790f789c4dea839f8c7bc7bcb2747cce2cfffa9e6dc6aadd689"
+        },
+        {
+          "path": "xiangyun.webp",
+          "size": 104528,
+          "sha256": "89322b0905b0ad9f198942f0d5ea1b18298ce0798013d959a11853abdce20f1b"
+        }
+      ]
+    },
+    {
+      "style": "cloud",
+      "name": "筋斗云",
+      "desc": "八卦卦象 + 悟空",
+      "files": [
+        {
+          "path": "cloud.gif",
+          "size": 745649,
+          "sha256": "6b4ad46fee163ea210b1bf31931334a6d47b5eed6c4304c5f76e391eab5e8bf6"
+        }
+      ]
+    },
+    {
+      "style": "gourd",
+      "name": "葫芦",
+      "desc": "葫芦藤 + 葫芦娃",
+      "files": [
+        {
+          "path": "gourd.gif",
+          "size": 535008,
+          "sha256": "ed1d3a9bfd14557a47104ebdae0610ea78eef2f07eef080de7812aad77cca9b1"
+        },
+        {
+          "path": "gourd-vine.webp",
+          "size": 223258,
+          "sha256": "09c56d5b3254a9acced15f97a29d141d44dff40837db074183d449318994167b"
+        },
+        {
+          "path": "gourd.webp",
+          "size": 4840,
+          "sha256": "ab5b9bbcb1cdd61f25f0c152af5f522a84607bc36a5d094e8413ef3714cfe209"
+        }
+      ]
+    },
+    {
+      "style": "inkglow",
+      "name": "沧元霞光",
+      "desc": "水墨长卷 + 孟川",
+      "files": [
+        {
+          "path": "inkglow.gif",
+          "size": 735430,
+          "sha256": "c97a5fd0e0968794b78d26a97e1937ea3d6b87b394b199c00f17ff9acbe37676"
+        },
+        {
+          "path": "scroll-unlit.webp",
+          "size": 146450,
+          "sha256": "f780cffec7521f05290cbb8c8bfe81b82fdcc401bafc1ad730ad9c33ca99cc66"
+        },
+        {
+          "path": "scroll-lit.webp",
+          "size": 253728,
+          "sha256": "64ffd2aabb179aba73d507fa0781c1d6c136480f56531be96a1eab90c0883fda"
+        }
+      ]
+    }
+  ]
+}
