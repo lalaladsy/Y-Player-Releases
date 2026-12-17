@@ -1,39 +1,38 @@
 {
   "stable": {
-    "version": "1.0.273",
-    "versionCode": 750,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.273/Y-PLAYER-1.0.273.apk",
-    "sha256": "d13560cf5dbb38b79fa498c85d3db63f5521541de35dec719943a3f320222a89",
-    "notes": "## 1.0.273\n\n- 仙侠「剑气」进度条重做为「青竹剑气」：整条是一根青竹，竹节＋竹叶\n- 沧元霞光进度条重做：八幅水墨山水拼成的水墨长卷，透空浮在进度条上，走到哪儿亮到哪儿，已缓存段淡灰\n- 异火进度条重做：火焰祥云纹，火在流动\n- 筋斗云进度条重做：道教八卦卦象\n- 葫芦进度条重做：写实葫芦藤，随进度长出小葫芦\n- 孟川贴纸重做：白发金甲 Q 版，动画带周身气焰与电弧",
+    "version": "1.0.274",
+    "versionCode": 751,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.274/Y-PLAYER-1.0.274.apk",
+    "sha256": "e63ede9e44e294f7bea169f6e5e07c3d4f1bf2908f9a50cc8a2fde56dfa0aae7",
+    "notes": "- 五款新增特殊进度条深度打磨：青竹剑气、异火、筋斗云、葫芦、沧元霞光\n- 青竹剑气：竹身冷暖层次、竹节明暗与叶片高光\n- 异火：火焰纹理对比更强，金红渐层更细腻，流动节奏更舒缓\n- 筋斗云：八卦卦象加入鎏金层次与灵珠般的高光\n- 葫芦：葫芦藤带柔和漆光，葫芦随播放进度平滑生长\n- 沧元霞光：长卷加入冷暖墨韵与细微灵光，保持透空与水墨质感\n- 仅打磨这五款新增样式，经典及此前样式未改动",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.273",
-        "versionCode": 750,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.273/Y-PLAYER-1.0.273.apk",
-        "sha256": "d13560cf5dbb38b79fa498c85d3db63f5521541de35dec719943a3f320222a89",
-        "notes": "## 1.0.273\n\n- 仙侠「剑气」进度条重做为「青竹剑气」：整条是一根青竹，竹节＋竹叶\n- 沧元霞光进度条重做：八幅水墨山水拼成的水墨长卷，透空浮在进度条上，走到哪儿亮到哪儿，已缓存段淡灰\n- 异火进度条重做：火焰祥云纹，火在流动\n- 筋斗云进度条重做：道教八卦卦象\n- 葫芦进度条重做：写实葫芦藤，随进度长出小葫芦\n- 孟川贴纸重做：白发金甲 Q 版，动画带周身气焰与电弧"
+        "version": "1.0.274",
+        "versionCode": 751,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.274/Y-PLAYER-1.0.274.apk",
+        "sha256": "e63ede9e44e294f7bea169f6e5e07c3d4f1bf2908f9a50cc8a2fde56dfa0aae7",
+        "notes": "- 五款新增特殊进度条深度打磨：青竹剑气、异火、筋斗云、葫芦、沧元霞光\n- 青竹剑气：竹身冷暖层次、竹节明暗与叶片高光\n- 异火：火焰纹理对比更强，金红渐层更细腻，流动节奏更舒缓\n- 筋斗云：八卦卦象加入鎏金层次与灵珠般的高光\n- 葫芦：葫芦藤带柔和漆光，葫芦随播放进度平滑生长\n- 沧元霞光：长卷加入冷暖墨韵与细微灵光，保持透空与水墨质感\n- 仅打磨这五款新增样式，经典及此前样式未改动"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.273",
-        "versionCode": 750,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Original-Releases/releases/download/v1.0.273/Y-PLAYER-1.0.273-original.apk",
-        "sha256": "ceb3b7bcb6c483a2799e9958d1005c2126b0850752b9e399836c8be96148cedd",
-        "notes": "## 1.0.273\n\n- 仙侠「剑气」进度条重做为「青竹剑气」：整条是一根青竹，竹节＋竹叶\n- 沧元霞光进度条重做：八幅水墨山水拼成的水墨长卷，透空浮在进度条上，走到哪儿亮到哪儿，已缓存段淡灰\n- 异火进度条重做：火焰祥云纹，火在流动\n- 筋斗云进度条重做：道教八卦卦象\n- 葫芦进度条重做：写实葫芦藤，随进度长出小葫芦\n- 孟川贴纸重做：白发金甲 Q 版，动画带周身气焰与电弧\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.274",
+        "versionCode": 751,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.274/Y-PLAYER-1.0.274-original.apk",
+        "sha256": "892da485a2135fdf170d589b73bf1200d05cec21b32e0a4691aa488b1d12b8fe",
+        "notes": "- 五款新增特殊进度条深度打磨：青竹剑气、异火、筋斗云、葫芦、沧元霞光\n- 青竹剑气：竹身冷暖层次、竹节明暗与叶片高光\n- 异火：火焰纹理对比更强，金红渐层更细腻，流动节奏更舒缓\n- 筋斗云：八卦卦象加入鎏金层次与灵珠般的高光\n- 葫芦：葫芦藤带柔和漆光，葫芦随播放进度平滑生长\n- 沧元霞光：长卷加入冷暖墨韵与细微灵光，保持透空与水墨质感\n- 仅打磨这五款新增样式，经典及此前样式未改动\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.273-beta",
-    "versionCode": 750,
+    "version": "1.0.274-beta",
+    "versionCode": 751,
     "apkUrl": "",
-    "sha256": "",
-    "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
+    "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
   "updated": "2026-12-17"
 }
