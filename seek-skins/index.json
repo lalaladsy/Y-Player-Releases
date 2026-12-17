@@ -1,7 +1,79 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-17",
   "packs": [
+    {
+      "style": "grass",
+      "name": "草地小新",
+      "desc": "草地进度条 + 小新进度球",
+      "files": [
+        {
+          "path": "shin-running.gif",
+          "size": 84725,
+          "sha256": "627cad6e52dba5749426fa329591b8668256c86cabf9d05caeafd7eb57b9dd01"
+        }
+      ]
+    },
+    {
+      "style": "rainbow",
+      "name": "彩虹猫",
+      "desc": "彩色进度条 + 彩虹猫",
+      "files": [
+        {
+          "path": "1000024167.gif",
+          "size": 22528,
+          "sha256": "457fc5821b785196f8ea4d1296492d65f75731370a30f6cc14b62b0bf2b235dd"
+        }
+      ]
+    },
+    {
+      "style": "galaxy",
+      "name": "星空银河",
+      "desc": "星空进度条 + 星球",
+      "files": [
+        {
+          "path": "1000024185.gif",
+          "size": 1783113,
+          "sha256": "a74f093a9064f7f76c9e7f92ea2561afcdd6d4e03b84790a7a9fa562b1525a2b"
+        }
+      ]
+    },
+    {
+      "style": "sakura",
+      "name": "樱花",
+      "desc": "樱花进度条 + 粉发少女",
+      "files": [
+        {
+          "path": "1000024190.gif",
+          "size": 411031,
+          "sha256": "625e90d2bb781944456371c947d98b5add3b593a08fb816c1912cb9ce4ae61b6"
+        }
+      ]
+    },
+    {
+      "style": "pixel",
+      "name": "像素",
+      "desc": "像素方块进度条 + 像素猫",
+      "files": [
+        {
+          "path": "1000024179.gif",
+          "size": 24878,
+          "sha256": "d97fa424535dd0b7016029ac3079a6c88489ddb8e3b06f86d31e33dda2d0a91e"
+        }
+      ]
+    },
+    {
+      "style": "neon",
+      "name": "霓虹",
+      "desc": "霓虹进度条 + 初音",
+      "files": [
+        {
+          "path": "1000024187.gif",
+          "size": 422283,
+          "sha256": "3c9cfb3fae56841d2d7f1f1b9324e37932a1f1d21be1d47eae4eb2c7c5277a83"
+        }
+      ]
+    },
     {
       "style": "sword",
       "name": "青竹剑气",
