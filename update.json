@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.286",
-    "versionCode": 763,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.286/Y-PLAYER-1.0.286.apk",
-    "sha256": "3807b099c26593c454bc4c21d2a931faf66a46bbb2e5b8699c1433c7fba4f3f6",
-    "notes": "- 修复后台任务卡在同一台服务器反复重试：选片时跳过已知不可播条目，不再占满 5 个候选位\n- 修复失败后每秒重试一次的风暴：失败冷却期内，总览页刷新或任务提前触发都不会立刻重开\n- 冷却结束到点后照常自动重试",
+    "version": "1.0.287",
+    "versionCode": 764,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.287/Y-PLAYER-1.0.287.apk",
+    "sha256": "5122cd708ae4f5bd7c9af5ce86162553533140842117006e946fbd240ac1d528",
+    "notes": "- 搜索页：来源服务器改为小标签，空结果更清楚，并提示下一步怎么做\n- 下载字体、进度条素材、更新包时改用统一样式的下载进度弹层\n- 服务器卡片图标右下角加连接状态小圆点（绿色=正常，红色=异常）\n- 空状态页面统一为：图标 + 标题 + 说明 + 按钮",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.286",
-        "versionCode": 763,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.286/Y-PLAYER-1.0.286.apk",
-        "sha256": "3807b099c26593c454bc4c21d2a931faf66a46bbb2e5b8699c1433c7fba4f3f6",
-        "notes": "- 修复后台任务卡在同一台服务器反复重试：选片时跳过已知不可播条目，不再占满 5 个候选位\n- 修复失败后每秒重试一次的风暴：失败冷却期内，总览页刷新或任务提前触发都不会立刻重开\n- 冷却结束到点后照常自动重试"
+        "version": "1.0.287",
+        "versionCode": 764,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.287/Y-PLAYER-1.0.287.apk",
+        "sha256": "5122cd708ae4f5bd7c9af5ce86162553533140842117006e946fbd240ac1d528",
+        "notes": "- 搜索页：来源服务器改为小标签，空结果更清楚，并提示下一步怎么做\n- 下载字体、进度条素材、更新包时改用统一样式的下载进度弹层\n- 服务器卡片图标右下角加连接状态小圆点（绿色=正常，红色=异常）\n- 空状态页面统一为：图标 + 标题 + 说明 + 按钮"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.286",
-        "versionCode": 763,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.286/Y-PLAYER-1.0.286-original.apk",
-        "sha256": "ec2458d13475713a21978d7dab7de11477a7725030fcc1db7b42332c08baf5f2",
-        "notes": "- 修复后台任务卡在同一台服务器反复重试：选片时跳过已知不可播条目，不再占满 5 个候选位\n- 修复失败后每秒重试一次的风暴：失败冷却期内，总览页刷新或任务提前触发都不会立刻重开\n- 冷却结束到点后照常自动重试\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.287",
+        "versionCode": 764,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.287/Y-PLAYER-1.0.287-original.apk",
+        "sha256": "c8c34025ffb94cf86d4d6a2266ddf3dbd2793e2956a5a289ebe7b114cd66db9e",
+        "notes": "- 搜索页：来源服务器改为小标签，空结果更清楚，并提示下一步怎么做\n- 下载字体、进度条素材、更新包时改用统一样式的下载进度弹层\n- 服务器卡片图标右下角加连接状态小圆点（绿色=正常，红色=异常）\n- 空状态页面统一为：图标 + 标题 + 说明 + 按钮\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.286-beta",
-    "versionCode": 763,
+    "version": "1.0.287-beta",
+    "versionCode": 764,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
