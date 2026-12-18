@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.285",
-    "versionCode": 762,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.285/Y-PLAYER-1.0.285.apk",
-    "sha256": "fb2a36db16648135d56386d1b6181dbb178107eef0e050e06500424a1e5cdd06",
-    "notes": "本次更新汇总（12-17）\n\n安装包瘦身\n- 除经典细条外的 11 款进度条样式素材改为在线按需下载，打开样式面板自动刷新在线清单\n- 清理内置服务器图标库（11 枚动图），图标库改走「添加图标库」或「本地导入」\n- 安装包体积 43.6 MB → 27.9 MB\n\n图标库\n- 内置三个在线 Emby 图标库：恩秀Emby图标库、离歌Emby专用、Emby图标库(圆)@baiitang\n- 省去手动添加图标库，目录与图标仍按需联网读取、下载\n\n进度条样式\n- 除经典细条外共 11 款可选，未下载的会标「需下载素材」，选中即提示体积并下载\n- 新增「管理进度条素材（在线）」：查看已下载/未下载、体积，支持下载、删除、刷新清单\n- 未下载素材时仍显示简化效果，不影响播放",
+    "version": "1.0.286",
+    "versionCode": 763,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.286/Y-PLAYER-1.0.286.apk",
+    "sha256": "3807b099c26593c454bc4c21d2a931faf66a46bbb2e5b8699c1433c7fba4f3f6",
+    "notes": "- 修复后台任务卡在同一台服务器反复重试：选片时跳过已知不可播条目，不再占满 5 个候选位\n- 修复失败后每秒重试一次的风暴：失败冷却期内，总览页刷新或任务提前触发都不会立刻重开\n- 冷却结束到点后照常自动重试",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.285",
-        "versionCode": 762,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.285/Y-PLAYER-1.0.285.apk",
-        "sha256": "fb2a36db16648135d56386d1b6181dbb178107eef0e050e06500424a1e5cdd06",
-        "notes": "本次更新汇总（12-17）\n\n安装包瘦身\n- 除经典细条外的 11 款进度条样式素材改为在线按需下载，打开样式面板自动刷新在线清单\n- 清理内置服务器图标库（11 枚动图），图标库改走「添加图标库」或「本地导入」\n- 安装包体积 43.6 MB → 27.9 MB\n\n图标库\n- 内置三个在线 Emby 图标库：恩秀Emby图标库、离歌Emby专用、Emby图标库(圆)@baiitang\n- 省去手动添加图标库，目录与图标仍按需联网读取、下载\n\n进度条样式\n- 除经典细条外共 11 款可选，未下载的会标「需下载素材」，选中即提示体积并下载\n- 新增「管理进度条素材（在线）」：查看已下载/未下载、体积，支持下载、删除、刷新清单\n- 未下载素材时仍显示简化效果，不影响播放"
+        "version": "1.0.286",
+        "versionCode": 763,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.286/Y-PLAYER-1.0.286.apk",
+        "sha256": "3807b099c26593c454bc4c21d2a931faf66a46bbb2e5b8699c1433c7fba4f3f6",
+        "notes": "- 修复后台任务卡在同一台服务器反复重试：选片时跳过已知不可播条目，不再占满 5 个候选位\n- 修复失败后每秒重试一次的风暴：失败冷却期内，总览页刷新或任务提前触发都不会立刻重开\n- 冷却结束到点后照常自动重试"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.285",
-        "versionCode": 762,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.285/Y-PLAYER-1.0.285-original.apk",
-        "sha256": "1e41f25102c05eba7d966377e85a945c407d2e2b1d905cb88f1140f8e02386bc",
-        "notes": "本次更新汇总（12-17）\n\n安装包瘦身\n- 除经典细条外的 11 款进度条样式素材改为在线按需下载，打开样式面板自动刷新在线清单\n- 清理内置服务器图标库（11 枚动图），图标库改走「添加图标库」或「本地导入」\n- 安装包体积 43.6 MB → 27.9 MB\n\n图标库\n- 内置三个在线 Emby 图标库：恩秀Emby图标库、离歌Emby专用、Emby图标库(圆)@baiitang\n- 省去手动添加图标库，目录与图标仍按需联网读取、下载\n\n进度条样式\n- 除经典细条外共 11 款可选，未下载的会标「需下载素材」，选中即提示体积并下载\n- 新增「管理进度条素材（在线）」：查看已下载/未下载、体积，支持下载、删除、刷新清单\n- 未下载素材时仍显示简化效果，不影响播放\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.286",
+        "versionCode": 763,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.286/Y-PLAYER-1.0.286-original.apk",
+        "sha256": "ec2458d13475713a21978d7dab7de11477a7725030fcc1db7b42332c08baf5f2",
+        "notes": "- 修复后台任务卡在同一台服务器反复重试：选片时跳过已知不可播条目，不再占满 5 个候选位\n- 修复失败后每秒重试一次的风暴：失败冷却期内，总览页刷新或任务提前触发都不会立刻重开\n- 冷却结束到点后照常自动重试\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.285-beta",
-    "versionCode": 762,
+    "version": "1.0.286-beta",
+    "versionCode": 763,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
