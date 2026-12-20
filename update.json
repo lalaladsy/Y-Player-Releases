@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.305",
-    "versionCode": 782,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.305/Y-PLAYER-1.0.305.apk",
-    "sha256": "7a9a3b98881c75163e8ffbe160bc45ef902371219bfdd35742f44d8da1f2881a",
-    "notes": "本次更新汇总（加载与刷新提速）\n\n刷新与缓存\n- 下拉刷新不再清空已缓存的封面：未变化的封面直接复用本地缓存，刷新后立刻还在\n- 合集封面请求尺寸与其它客户端对齐（300×400），可直接命中服务端已缓存的封面\n- 媒体库与首页媒体库预览改为「先显示上次内容、后台再刷新」：再次进入同一媒体库立即有内容，数据没变不重画\n- 已加载过的列表 10 分钟内再次进入直接显示，不再等待网络",
+    "version": "1.0.306",
+    "versionCode": 783,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.306/Y-PLAYER-1.0.306.apk",
+    "sha256": "a85b4b974e4f9c4b9f8ff9b5e22b32c5d4b13a855cff25226670af387d2e6918",
+    "notes": "本次更新：服务器线路「同步线路」\n\n- 服务器线路页新增「⟳ 同步线路」：点一下即可从服务器拉取全部可用线路并加入列表\n- 同步下来的线路标注「服务器同步」；服务器已下线的线路自动移除（手动添加的保留）\n- 不支持的服务器会提示「此服务器不支持从服务器获取线路」",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.305",
-        "versionCode": 782,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.305/Y-PLAYER-1.0.305.apk",
-        "sha256": "7a9a3b98881c75163e8ffbe160bc45ef902371219bfdd35742f44d8da1f2881a",
-        "notes": "本次更新汇总（加载与刷新提速）\n\n刷新与缓存\n- 下拉刷新不再清空已缓存的封面：未变化的封面直接复用本地缓存，刷新后立刻还在\n- 合集封面请求尺寸与其它客户端对齐（300×400），可直接命中服务端已缓存的封面\n- 媒体库与首页媒体库预览改为「先显示上次内容、后台再刷新」：再次进入同一媒体库立即有内容，数据没变不重画\n- 已加载过的列表 10 分钟内再次进入直接显示，不再等待网络"
+        "version": "1.0.306",
+        "versionCode": 783,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.306/Y-PLAYER-1.0.306.apk",
+        "sha256": "a85b4b974e4f9c4b9f8ff9b5e22b32c5d4b13a855cff25226670af387d2e6918",
+        "notes": "本次更新：服务器线路「同步线路」\n\n- 服务器线路页新增「⟳ 同步线路」：点一下即可从服务器拉取全部可用线路并加入列表\n- 同步下来的线路标注「服务器同步」；服务器已下线的线路自动移除（手动添加的保留）\n- 不支持的服务器会提示「此服务器不支持从服务器获取线路」"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.305",
-        "versionCode": 782,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.305/Y-PLAYER-1.0.305-original.apk",
-        "sha256": "710ab3f3134a23f9306725d1587c465df71aae32ea960f506ccd9ad27e4b99d3",
-        "notes": "本次更新汇总（加载与刷新提速）\n\n刷新与缓存\n- 下拉刷新不再清空已缓存的封面：未变化的封面直接复用本地缓存，刷新后立刻还在\n- 合集封面请求尺寸与其它客户端对齐（300×400），可直接命中服务端已缓存的封面\n- 媒体库与首页媒体库预览改为「先显示上次内容、后台再刷新」：再次进入同一媒体库立即有内容，数据没变不重画\n- 已加载过的列表 10 分钟内再次进入直接显示，不再等待网络\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.306",
+        "versionCode": 783,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.306/Y-PLAYER-1.0.306-original.apk",
+        "sha256": "c11d3ae9c0a8b8166f404057226a7e78e86a6a9b65eb7e7ee2f4d22fe68c3b53",
+        "notes": "本次更新：服务器线路「同步线路」\n\n- 服务器线路页新增「⟳ 同步线路」：点一下即可从服务器拉取全部可用线路并加入列表\n- 同步下来的线路标注「服务器同步」；服务器已下线的线路自动移除（手动添加的保留）\n- 不支持的服务器会提示「此服务器不支持从服务器获取线路」\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.305-beta",
-    "versionCode": 782,
+    "version": "1.0.306-beta",
+    "versionCode": 783,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
