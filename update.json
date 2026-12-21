@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.306",
-    "versionCode": 783,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.306/Y-PLAYER-1.0.306.apk",
-    "sha256": "a85b4b974e4f9c4b9f8ff9b5e22b32c5d4b13a855cff25226670af387d2e6918",
-    "notes": "本次更新：服务器线路「同步线路」\n\n- 服务器线路页新增「⟳ 同步线路」：点一下即可从服务器拉取全部可用线路并加入列表\n- 同步下来的线路标注「服务器同步」；服务器已下线的线路自动移除（手动添加的保留）\n- 不支持的服务器会提示「此服务器不支持从服务器获取线路」",
+    "version": "1.0.307",
+    "versionCode": 784,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.307/Y-PLAYER-1.0.307.apk",
+    "sha256": "61508922652f948027d1f52dfe140c37507958abbedae884753444bf3265e72f",
+    "notes": "- 服务器状态灯更准确：登录失效（例如改了密码）的服务器会显示红点并标注「登录已失效」，不再误显示为在线\n- 已就绪服务器会定期自动复查状态（约 5 分钟一次），服务器页下拉刷新可立即重新检测\n- 失效的服务器不会自动重新登录，点服务器菜单里的「重新登录」即可",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.306",
-        "versionCode": 783,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.306/Y-PLAYER-1.0.306.apk",
-        "sha256": "a85b4b974e4f9c4b9f8ff9b5e22b32c5d4b13a855cff25226670af387d2e6918",
-        "notes": "本次更新：服务器线路「同步线路」\n\n- 服务器线路页新增「⟳ 同步线路」：点一下即可从服务器拉取全部可用线路并加入列表\n- 同步下来的线路标注「服务器同步」；服务器已下线的线路自动移除（手动添加的保留）\n- 不支持的服务器会提示「此服务器不支持从服务器获取线路」"
+        "version": "1.0.307",
+        "versionCode": 784,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.307/Y-PLAYER-1.0.307.apk",
+        "sha256": "61508922652f948027d1f52dfe140c37507958abbedae884753444bf3265e72f",
+        "notes": "- 服务器状态灯更准确：登录失效（例如改了密码）的服务器会显示红点并标注「登录已失效」，不再误显示为在线\n- 已就绪服务器会定期自动复查状态（约 5 分钟一次），服务器页下拉刷新可立即重新检测\n- 失效的服务器不会自动重新登录，点服务器菜单里的「重新登录」即可"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.306",
-        "versionCode": 783,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.306/Y-PLAYER-1.0.306-original.apk",
-        "sha256": "c11d3ae9c0a8b8166f404057226a7e78e86a6a9b65eb7e7ee2f4d22fe68c3b53",
-        "notes": "本次更新：服务器线路「同步线路」\n\n- 服务器线路页新增「⟳ 同步线路」：点一下即可从服务器拉取全部可用线路并加入列表\n- 同步下来的线路标注「服务器同步」；服务器已下线的线路自动移除（手动添加的保留）\n- 不支持的服务器会提示「此服务器不支持从服务器获取线路」\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.307",
+        "versionCode": 784,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.307/Y-PLAYER-1.0.307-original.apk",
+        "sha256": "0b1f24793cff470af4410dd07ff596b5b06faaa2a1b461e4837ae4b6e382b4cc",
+        "notes": "- 服务器状态灯更准确：登录失效（例如改了密码）的服务器会显示红点并标注「登录已失效」，不再误显示为在线\n- 已就绪服务器会定期自动复查状态（约 5 分钟一次），服务器页下拉刷新可立即重新检测\n- 失效的服务器不会自动重新登录，点服务器菜单里的「重新登录」即可\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.306-beta",
-    "versionCode": 783,
+    "version": "1.0.307-beta",
+    "versionCode": 784,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }
