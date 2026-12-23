@@ -1,36 +1,36 @@
 {
   "stable": {
-    "version": "1.0.308",
-    "versionCode": 785,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.308/Y-PLAYER-1.0.308.apk",
-    "sha256": "76fb237bfe6eaec589811d76f639c6fd1a612354b48e73668660b505d5f19245",
-    "notes": "- 修复播放页关闭弹幕后「弹幕」按钮消失的问题：按钮现在始终保留（关闭时变淡），点一下就能重新打开弹幕",
+    "version": "1.0.309",
+    "versionCode": 786,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.309/Y-PLAYER-1.0.309.apk",
+    "sha256": "82a0427a51a892a93a66aa5a83834bd67ef2e95475dbb7ac0aba2c5d9b6365fe",
+    "notes": "- 弹幕搜索重做：先搜番剧（带海报、共几集、类型），选中后再选剧集，搜得更快、看得更清楚\n- 支持多个弹幕源同时搜索：结果合并显示来源，顶部可按「全部 / 各个弹幕源」筛选\n- 剧集选择列表只显示集名，不再挤成一坨\n- 修复媒体库翻页到一半就显示「没有更多了」的问题（缓存后翻页退回浅层目录导致提前到底）",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.308",
-        "versionCode": 785,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.308/Y-PLAYER-1.0.308.apk",
-        "sha256": "76fb237bfe6eaec589811d76f639c6fd1a612354b48e73668660b505d5f19245",
-        "notes": "- 修复播放页关闭弹幕后「弹幕」按钮消失的问题：按钮现在始终保留（关闭时变淡），点一下就能重新打开弹幕"
+        "version": "1.0.309",
+        "versionCode": 786,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.309/Y-PLAYER-1.0.309.apk",
+        "sha256": "82a0427a51a892a93a66aa5a83834bd67ef2e95475dbb7ac0aba2c5d9b6365fe",
+        "notes": "- 弹幕搜索重做：先搜番剧（带海报、共几集、类型），选中后再选剧集，搜得更快、看得更清楚\n- 支持多个弹幕源同时搜索：结果合并显示来源，顶部可按「全部 / 各个弹幕源」筛选\n- 剧集选择列表只显示集名，不再挤成一坨\n- 修复媒体库翻页到一半就显示「没有更多了」的问题（缓存后翻页退回浅层目录导致提前到底）"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.308",
-        "versionCode": 785,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.308/Y-PLAYER-1.0.308-original.apk",
-        "sha256": "40714bb18476d393d27b2daf33a70462ad269d585c8b568aa999787e68699b07",
-        "notes": "- 修复播放页关闭弹幕后「弹幕」按钮消失的问题：按钮现在始终保留（关闭时变淡），点一下就能重新打开弹幕\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.309",
+        "versionCode": 786,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.309/Y-PLAYER-1.0.309-original.apk",
+        "sha256": "44d7aa39166a86e0bbe3af2681186683f6edd85e7e91f139caff88dbed4db5fa",
+        "notes": "- 弹幕搜索重做：先搜番剧（带海报、共几集、类型），选中后再选剧集，搜得更快、看得更清楚\n- 支持多个弹幕源同时搜索：结果合并显示来源，顶部可按「全部 / 各个弹幕源」筛选\n- 剧集选择列表只显示集名，不再挤成一坨\n- 修复媒体库翻页到一半就显示「没有更多了」的问题（缓存后翻页退回浅层目录导致提前到底）\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.308-beta",
-    "versionCode": 785,
+    "version": "1.0.309-beta",
+    "versionCode": 786,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
