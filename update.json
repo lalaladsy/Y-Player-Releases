@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.307",
-    "versionCode": 784,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.307/Y-PLAYER-1.0.307.apk",
-    "sha256": "61508922652f948027d1f52dfe140c37507958abbedae884753444bf3265e72f",
-    "notes": "- 服务器状态灯更准确：登录失效（例如改了密码）的服务器会显示红点并标注「登录已失效」，不再误显示为在线\n- 已就绪服务器会定期自动复查状态（约 5 分钟一次），服务器页下拉刷新可立即重新检测\n- 失效的服务器不会自动重新登录，点服务器菜单里的「重新登录」即可",
+    "version": "1.0.308",
+    "versionCode": 785,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.308/Y-PLAYER-1.0.308.apk",
+    "sha256": "76fb237bfe6eaec589811d76f639c6fd1a612354b48e73668660b505d5f19245",
+    "notes": "- 修复播放页关闭弹幕后「弹幕」按钮消失的问题：按钮现在始终保留（关闭时变淡），点一下就能重新打开弹幕",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.307",
-        "versionCode": 784,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.307/Y-PLAYER-1.0.307.apk",
-        "sha256": "61508922652f948027d1f52dfe140c37507958abbedae884753444bf3265e72f",
-        "notes": "- 服务器状态灯更准确：登录失效（例如改了密码）的服务器会显示红点并标注「登录已失效」，不再误显示为在线\n- 已就绪服务器会定期自动复查状态（约 5 分钟一次），服务器页下拉刷新可立即重新检测\n- 失效的服务器不会自动重新登录，点服务器菜单里的「重新登录」即可"
+        "version": "1.0.308",
+        "versionCode": 785,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.308/Y-PLAYER-1.0.308.apk",
+        "sha256": "76fb237bfe6eaec589811d76f639c6fd1a612354b48e73668660b505d5f19245",
+        "notes": "- 修复播放页关闭弹幕后「弹幕」按钮消失的问题：按钮现在始终保留（关闭时变淡），点一下就能重新打开弹幕"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.307",
-        "versionCode": 784,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.307/Y-PLAYER-1.0.307-original.apk",
-        "sha256": "0b1f24793cff470af4410dd07ff596b5b06faaa2a1b461e4837ae4b6e382b4cc",
-        "notes": "- 服务器状态灯更准确：登录失效（例如改了密码）的服务器会显示红点并标注「登录已失效」，不再误显示为在线\n- 已就绪服务器会定期自动复查状态（约 5 分钟一次），服务器页下拉刷新可立即重新检测\n- 失效的服务器不会自动重新登录，点服务器菜单里的「重新登录」即可\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.308",
+        "versionCode": 785,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.308/Y-PLAYER-1.0.308-original.apk",
+        "sha256": "40714bb18476d393d27b2daf33a70462ad269d585c8b568aa999787e68699b07",
+        "notes": "- 修复播放页关闭弹幕后「弹幕」按钮消失的问题：按钮现在始终保留（关闭时变淡），点一下就能重新打开弹幕\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.307-beta",
-    "versionCode": 784,
+    "version": "1.0.308-beta",
+    "versionCode": 785,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
 }
