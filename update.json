@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.331",
-    "versionCode": 808,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.331/Y-PLAYER-1.0.331.apk",
-    "sha256": "a7c6a5aa76cf2745374146327b89daf232e3b7bb2db4c8f7631f4dbe1d449cf6",
-    "notes": "修复：后台任务到点没自动开始，打开 App 后才开始\n\n- 后台任务到点后立即重排下一次唤醒，不再依赖延时回调（熄屏时后台进程可能几秒内就被冻结，导致后续调度丢失）\n- 后台定时检查在异常情况下也会重新排上下一次唤醒\n- App 启动时若没有待运行任务，立即补排下一次唤醒\n- 后台任务诊断日志补充拦截记录，方便定位",
+    "version": "1.0.334",
+    "versionCode": 811,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.334/Y-PLAYER-1.0.334.apk",
+    "sha256": "7f16023d2bb5e51ed36d47aa9633ed68afa48230122e4b19d30bab20e7d9e47c",
+    "notes": "修复：网盘 302 直链服务器统一适配\n\n- 服务器没给出真正直连地址（为空或是 HLS 地址）时，统一改用标准静态流地址先试直连（触发网盘秒传 / 302）\n- 直连放不了时自动回落到服务器给的地址 / 转码\n- 适用于各类网盘授权服 / 302 网关",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.331",
-        "versionCode": 808,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.331/Y-PLAYER-1.0.331.apk",
-        "sha256": "a7c6a5aa76cf2745374146327b89daf232e3b7bb2db4c8f7631f4dbe1d449cf6",
-        "notes": "修复：后台任务到点没自动开始，打开 App 后才开始\n\n- 后台任务到点后立即重排下一次唤醒，不再依赖延时回调（熄屏时后台进程可能几秒内就被冻结，导致后续调度丢失）\n- 后台定时检查在异常情况下也会重新排上下一次唤醒\n- App 启动时若没有待运行任务，立即补排下一次唤醒\n- 后台任务诊断日志补充拦截记录，方便定位"
+        "version": "1.0.334",
+        "versionCode": 811,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.334/Y-PLAYER-1.0.334.apk",
+        "sha256": "7f16023d2bb5e51ed36d47aa9633ed68afa48230122e4b19d30bab20e7d9e47c",
+        "notes": "修复：网盘 302 直链服务器统一适配\n\n- 服务器没给出真正直连地址（为空或是 HLS 地址）时，统一改用标准静态流地址先试直连（触发网盘秒传 / 302）\n- 直连放不了时自动回落到服务器给的地址 / 转码\n- 适用于各类网盘授权服 / 302 网关"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.331",
-        "versionCode": 808,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.331/Y-PLAYER-1.0.331-original.apk",
-        "sha256": "67945a26b0d13a72610e778b47a5893d2453739cf1c17c6cd3d0388aca74cf85",
-        "notes": "修复：后台任务到点没自动开始，打开 App 后才开始\n\n- 后台任务到点后立即重排下一次唤醒，不再依赖延时回调（熄屏时后台进程可能几秒内就被冻结，导致后续调度丢失）\n- 后台定时检查在异常情况下也会重新排上下一次唤醒\n- App 启动时若没有待运行任务，立即补排下一次唤醒\n- 后台任务诊断日志补充拦截记录，方便定位\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.334",
+        "versionCode": 811,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.334/Y-PLAYER-1.0.334-original.apk",
+        "sha256": "5859be1fe7d8d5284811a0b9273fda7e8d9ababc6159a6ed5f4b870799825731",
+        "notes": "修复：网盘 302 直链服务器统一适配\n\n- 服务器没给出真正直连地址（为空或是 HLS 地址）时，统一改用标准静态流地址先试直连（触发网盘秒传 / 302）\n- 直连放不了时自动回落到服务器给的地址 / 转码\n- 适用于各类网盘授权服 / 302 网关\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.331-beta",
-    "versionCode": 808,
+    "version": "1.0.334-beta",
+    "versionCode": 811,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }
