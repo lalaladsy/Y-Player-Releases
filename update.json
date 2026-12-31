@@ -1,38 +1,38 @@
 {
   "stable": {
-    "version": "1.0.334",
-    "versionCode": 811,
-    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.334/Y-PLAYER-1.0.334.apk",
-    "sha256": "7f16023d2bb5e51ed36d47aa9633ed68afa48230122e4b19d30bab20e7d9e47c",
-    "notes": "修复：网盘 302 直链服务器统一适配\n\n- 服务器没给出真正直连地址（为空或是 HLS 地址）时，统一改用标准静态流地址先试直连（触发网盘秒传 / 302）\n- 直连放不了时自动回落到服务器给的地址 / 转码\n- 适用于各类网盘授权服 / 302 网关",
+    "version": "1.0.336",
+    "versionCode": 813,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.336/Y-PLAYER-1.0.336.apk",
+    "sha256": "1d5459c9998f3edef66374a3ac5653b007e2a8e6dcd1740aa0f7af061e830948",
+    "notes": "修复：多台服务器后台任务一直不开始\n\n- 后台任务被判定卡住后，播放循环没有真正停止，会持续占用解析资源，导致后面排队的服务器起不来；现在会立即停干净\n- 新建后台任务前先清理残留的上一轮\n- 修复部分服务器（IPv6 地址）解析失败的问题",
     "editions": [
       {
         "id": "standard",
         "name": "正式版",
         "packageName": "com.yplayer.app",
-        "version": "1.0.334",
-        "versionCode": 811,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.334/Y-PLAYER-1.0.334.apk",
-        "sha256": "7f16023d2bb5e51ed36d47aa9633ed68afa48230122e4b19d30bab20e7d9e47c",
-        "notes": "修复：网盘 302 直链服务器统一适配\n\n- 服务器没给出真正直连地址（为空或是 HLS 地址）时，统一改用标准静态流地址先试直连（触发网盘秒传 / 302）\n- 直连放不了时自动回落到服务器给的地址 / 转码\n- 适用于各类网盘授权服 / 302 网关"
+        "version": "1.0.336",
+        "versionCode": 813,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.336/Y-PLAYER-1.0.336.apk",
+        "sha256": "1d5459c9998f3edef66374a3ac5653b007e2a8e6dcd1740aa0f7af061e830948",
+        "notes": "修复：多台服务器后台任务一直不开始\n\n- 后台任务被判定卡住后，播放循环没有真正停止，会持续占用解析资源，导致后面排队的服务器起不来；现在会立即停干净\n- 新建后台任务前先清理残留的上一轮\n- 修复部分服务器（IPv6 地址）解析失败的问题"
       },
       {
         "id": "original",
         "name": "原包版",
         "packageName": "com.YellowGoose.BaiPiao",
-        "version": "1.0.334",
-        "versionCode": 811,
-        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.334/Y-PLAYER-1.0.334-original.apk",
-        "sha256": "5859be1fe7d8d5284811a0b9273fda7e8d9ababc6159a6ed5f4b870799825731",
-        "notes": "修复：网盘 302 直链服务器统一适配\n\n- 服务器没给出真正直连地址（为空或是 HLS 地址）时，统一改用标准静态流地址先试直连（触发网盘秒传 / 302）\n- 直连放不了时自动回落到服务器给的地址 / 转码\n- 适用于各类网盘授权服 / 302 网关\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
+        "version": "1.0.336",
+        "versionCode": 813,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Releases/releases/download/v1.0.336/Y-PLAYER-1.0.336-original.apk",
+        "sha256": "4359166ee644086669cb9998a9c6b870ffe6d62d0154b35dedd9324bf8509938",
+        "notes": "修复：多台服务器后台任务一直不开始\n\n- 后台任务被判定卡住后，播放循环没有真正停止，会持续占用解析资源，导致后面排队的服务器起不来；现在会立即停干净\n- 新建后台任务前先清理残留的上一轮\n- 修复部分服务器（IPv6 地址）解析失败的问题\n\n原包版说明：包名 com.YellowGoose.BaiPiao，功能与正式版完全一致，可与正式版同时安装。"
       }
     ]
   },
   "beta": {
-    "version": "1.0.334-beta",
-    "versionCode": 811,
+    "version": "1.0.336-beta",
+    "versionCode": 813,
     "apkUrl": "",
     "notes": "内部测试版（独立包名 + 独立签名），不对外分发。"
   },
-  "updated": "2026-12-28"
+  "updated": "2027-01-01"
 }
